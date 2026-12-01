@@ -28,6 +28,7 @@ const map = L.map('map', { zoomControl: false, layers: [layers[baseName] || laye
 map.attributionControl.setPrefix(false);
 const layersCtl = L.control.layers(layers, null, { position: 'bottomright' }).addTo(map);
 L.control.scale({ imperial: false, position: 'bottomleft' }).addTo(map);
+L.control.zoom({ position: 'bottomleft', zoomInTitle: 'Ingrandisci', zoomOutTitle: 'Rimpicciolisci' }).addTo(map);
 map.on('baselayerchange', (e) => ls.set('base', e.name));
 map.fitBounds(ZONE);
 
@@ -74,7 +75,29 @@ function popupHtml(t) {
   const el = (t.up != null) ? ` · ↑ ${t.up} m · ↓ ${t.down} m` : '';
   const links = [`<a href="${t.gpx}" download>Scarica GPX</a>`];
   if (t.url) links.push(`<a href="${t.url}" target="_blank" rel="noopener">Apri su ${t.src === 'trailforks' ? 'Trailforks' : 'komoot'}</a>`);
-  return `<div class="pop"><h4>${t.name}</h4><div class="meta">${fmtKm(t.len)}${el}</div>${links.join('')}</div>`;
+  const d = document.createElement('div');
+  d.innerHTML = `<div class="pop"><h4></h4><div class="meta">${fmtKm(t.len)}${el}</div>${links.join('')}</div>`;
+  d.querySelector('h4').textContent = t.name;
+  return withHide(d, t);
+}
+
+// Pulsante "Nascondi" in fondo a ogni fumetto: la traccia si rimostra dall'elenco (occhio).
+function withHide(d, t) {
+  const pop = d.querySelector('.pop') || d;
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'hide-btn';
+  b.textContent = 'Nascondi';
+  b.title = 'Nascondi questa traccia (la rimostri dall\'elenco con l\'occhio)';
+  b.addEventListener('click', (e) => { e.stopPropagation(); map.closePopup(); setHidden(t, true); showHint(t); });
+  pop.appendChild(b);
+  return d;
+}
+function showHint(t) {
+  const where = t.ride ? 'Giri' : 'Sentieri';
+  showStatus(`Ho nascosto <b></b>. Per rivederlo: pannello in basso, scheda ${where}, tocca l'occhio.`);
+  status.querySelector('b').textContent = t.ipo ? `Ipotesi ${t.letter}` : t.name;
+  clearTimeout(showHint.timer);
+  showHint.timer = setTimeout(() => { if (watchId == null) status.hidden = true; }, 3500);
 }
 
 function drawTrack(t) {
@@ -88,7 +111,7 @@ function drawTrack(t) {
     .bindTooltip(t.name + ' · inizio').addTo(g);
   L.circleMarker(ll[ll.length - 1], { radius: 6, color: t.color, weight: 3, fillColor: '#fff', fillOpacity: 1 })
     .bindTooltip(t.name + ' · fine').addTo(g);
-  g.bindPopup(popupHtml(t), { autoPanPaddingTopLeft: [10, 80], autoPanPaddingBottomRight: [70, 80] });
+  g.bindPopup(() => popupHtml(t), { autoPanPaddingTopLeft: [10, 80], autoPanPaddingBottomRight: [70, 80] });
   g.on('popupopen', () => t.line.setStyle({ weight: 8 }));
   g.on('popupclose', () => t.line.setStyle({ weight: 5 }));
   t.group = g;
@@ -96,7 +119,7 @@ function drawTrack(t) {
 }
 
 function setHidden(t, hide) {
-  const g = t.ride ? rideGroup : group;
+  const g = t.ride ? rideGroup : t.ipo ? ipotesi : group;
   if (hide) { hidden.add(t.id); g.removeLayer(t.group); }
   else { hidden.delete(t.id); g.addLayer(t.group); }
   ls.set('hidden', [...hidden]);
@@ -130,7 +153,7 @@ function drawRide(r) {
   L.circleMarker(ll[0], { ...ridePane, radius: 5, color: '#fff', weight: 2, fillColor: r.color, fillOpacity: 1 }).bindTooltip(r.name + ' · partenza').addTo(g);
   L.circleMarker(ll[ll.length - 1], { ...ridePane, radius: 5, color: r.color, weight: 3, fillColor: '#fff', fillOpacity: 1 }).bindTooltip(r.name + ' · arrivo').addTo(g);
   const html = ridePopupHtml(r);
-  g.bindPopup(() => { const d = document.createElement('div'); d.innerHTML = html; d.querySelector('h4').textContent = r.name; return d; },
+  g.bindPopup(() => { const d = document.createElement('div'); d.innerHTML = html; d.querySelector('h4').textContent = r.name; return withHide(d, r); },
     { autoPanPaddingTopLeft: [10, 80], autoPanPaddingBottomRight: [70, 80] });
   g.on('popupopen', () => r.line.setStyle({ weight: 7 }));
   g.on('popupclose', () => r.line.setStyle({ weight: 4 }));
@@ -159,6 +182,7 @@ function renderRides() {
 
 function focusTrack(t) {
   if (hidden.has(t.id)) setHidden(t, false);
+  if (t.ipo && !map.hasLayer(ipotesi)) ipotesi.addTo(map);
   closeSheet();
   map.fitBounds(t.line.getBounds(), { paddingTopLeft: [20, 80], paddingBottomRight: [70, 90] });
   setTimeout(() => t.group.openPopup(t.line.getCenter()), 300);
@@ -193,6 +217,24 @@ function renderList() {
     row.addEventListener('click', () => focusTrack(t));
     row.querySelector('.eye').addEventListener('click', (e) => { e.stopPropagation(); setHidden(t, !hidden.has(t.id)); });
     list.appendChild(row);
+  }
+  if (ipos.length) {
+    const h = document.createElement('div');
+    h.className = 'list-head';
+    h.textContent = 'Ipotesi di tracciato (da verificare)';
+    list.appendChild(h);
+    for (const k of ipos) {
+      const off = hidden.has(k.id);
+      const row = document.createElement('div');
+      row.className = 'row' + (off ? ' off' : '');
+      row.innerHTML = `<span class="sw dots" style="color:${k.color}"></span>
+        <span class="txt"><div class="name"></div><div class="meta">${fmtKm(k.len)} · ${k.z0} → ${k.z1} m · media ${String(k.avg).replace('.', ',')}%</div></span>
+        <button class="eye" aria-label="${off ? 'Mostra' : 'Nascondi'} ipotesi ${k.letter}">${off ? eyeOff : eyeOn}</button>`;
+      row.querySelector('.name').textContent = `${k.letter} · ${k.name}`;
+      row.addEventListener('click', () => focusTrack(k));
+      row.querySelector('.eye').addEventListener('click', (e) => { e.stopPropagation(); setHidden(k, !hidden.has(k.id)); });
+      list.appendChild(row);
+    }
   }
 }
 
@@ -399,14 +441,16 @@ map.on('zoomend', syncLabels); syncLabels();
 // ---------- ipotesi di tracciato (studio del terreno, da verificare) ----------
 map.createPane('ipotesi').style.zIndex = 385; // sopra i confini, sotto giri e sentieri
 const ipotesi = L.layerGroup();
+let ipos = [];
 fetch('ipotesi.json').then((r) => r.json()).then((data) => {
   const opt = { pane: 'ipotesi' };
   for (const k of data) {
+    k.ipo = true; k.letter = k.id; k.id = 'ipotesi-' + k.id;
     const g = L.featureGroup();
     L.polyline(k.pts, { ...opt, color: '#fff', weight: 6, opacity: 0.7, interactive: false }).addTo(g);
-    const line = L.polyline(k.pts, { ...opt, color: k.color, weight: 3, dashArray: '2 6', lineCap: 'round' }).addTo(g);
+    const line = k.line = L.polyline(k.pts, { ...opt, color: k.color, weight: 3, dashArray: '2 6', lineCap: 'round' }).addTo(g);
     L.polyline(k.pts, { ...opt, color: '#000', weight: 22, opacity: 0 }).addTo(g);
-    L.marker(k.pts[0], { zIndexOffset: -100, icon: L.divIcon({ className: '', html: `<div class="ipo-pin" style="background:${k.color}">${k.id}</div>`, iconSize: [22, 22], iconAnchor: [11, 11] }) }).addTo(g);
+    L.marker(k.pts[0], { zIndexOffset: -100, icon: L.divIcon({ className: '', html: `<div class="ipo-pin" style="background:${k.color}">${k.letter}</div>`, iconSize: [22, 22], iconAnchor: [11, 11] }) }).addTo(g);
     g.bindPopup(() => {
       const d = document.createElement('div');
       d.className = 'pop';
@@ -414,13 +458,16 @@ fetch('ipotesi.json').then((r) => r.json()).then((data) => {
         + `${k.osm ? `<br>${k.osm}% su tracce già mappate in OpenStreetMap` : ''}</div>`
         + `<div class="ipo-note">Ipotesi calcolata dal modello del terreno: non è un sentiero esistente. Da verificare sul posto, con il permesso dei proprietari.</div>`
         + `<a href="${k.gpx}" download>Scarica GPX</a>`;
-      d.querySelector('h4').textContent = `Ipotesi ${k.id} · ${k.name}`;
-      return d;
+      d.querySelector('h4').textContent = `Ipotesi ${k.letter} · ${k.name}`;
+      return withHide(d, k);
     }, { autoPanPaddingTopLeft: [10, 80], autoPanPaddingBottomRight: [70, 80] });
     g.on('popupopen', () => line.setStyle({ weight: 5 }));
     g.on('popupclose', () => line.setStyle({ weight: 3 }));
-    g.addTo(ipotesi);
+    k.group = g;
+    if (!hidden.has(k.id)) g.addTo(ipotesi);
   }
+  ipos = data;
+  renderList();
   layersCtl.addOverlay(ipotesi, 'Ipotesi di tracciato');
   map.on('overlayadd', (e) => { if (e.layer === ipotesi) map.attributionControl.addAttribution('Ipotesi: DTM © Regione Liguria'); });
   map.on('overlayremove', (e) => { if (e.layer === ipotesi) map.attributionControl.removeAttribution('Ipotesi: DTM © Regione Liguria'); });

@@ -14,7 +14,9 @@ Mappa da portare in giro dei sentieri e-bike/MTB di Monte Nero e dintorni (Bordi
   - La posizione resta sul telefono, non viene inviata a nessuno.
 - **Elenco sentieri** (pannello in basso): ordinati dal più vicino quando il GPS è attivo. Tocca un sentiero per inquadrarlo; l'occhio lo mostra o nasconde.
 - **Confini comunali** (linea grigia tratto-punto, con il nome del comune al centro e, avvicinando la mappa, in piccolo lungo il confine da entrambi i lati): si accendono e spengono dal pulsante dei livelli in basso a destra. Fonte: OpenStreetMap.
-- **Ipotesi di tracciato** (linee sottili a puntini con una lettera, livello attivabile in basso a destra): 6 discese possibili sul versante tra Passo Lisega, Bottazzi e Ospedaletti, calcolate dal modello del terreno della Regione Liguria (DTM 5 m, ed. 2023). Non sono sentieri esistenti: vanno verificate sul posto.
+- **Ipotesi di tracciato** (linee sottili a puntini con una lettera, livello attivabile in basso a destra, elenco in fondo alla scheda Sentieri): 4 discese possibili sul versante tra la dorsale di Colla di Montenero e il giro del 01.12.26, calcolate dal modello del terreno della Regione Liguria (DTM 5 m, ed. 2023). Non sono sentieri esistenti: vanno verificate sul posto.
+- **Nascondi** dal fumetto di ogni sentiero, giro o ipotesi; si rimostra dall'elenco con l'occhio.
+- **+ e −** in basso a sinistra per ingrandire e rimpicciolire.
 - **Scarica GPX** e **Apri su komoot** dal fumetto di ogni sentiero.
 - **Funziona senza segnale**: il pulsante con la freccia in giù salva sul telefono la mappa topografica della zona (circa 30 MB, meglio col Wi-Fi). Anche i riquadri già visti restano salvati.
 
