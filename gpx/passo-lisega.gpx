@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Passo Lisega</name>
+    <desc>Fonte: Trailforks. Singletrack, difficoltà rossa, solo in discesa.</desc>
+    <link href="https://www.trailforks.com/trails/passo-lisega/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Passo Lisega</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.81475" lon="7.69518"><ele>533</ele></trkpt>
+      <trkpt lat="43.81477" lon="7.69539"><ele>533</ele></trkpt>
+      <trkpt lat="43.81485" lon="7.69557"><ele>530</ele></trkpt>
+      <trkpt lat="43.81483" lon="7.69559"><ele>530</ele></trkpt>
+      <trkpt lat="43.81471" lon="7.69561"><ele>530</ele></trkpt>
+      <trkpt lat="43.81465" lon="7.69569"><ele>530</ele></trkpt>
+      <trkpt lat="43.81463" lon="7.69576"><ele>522</ele></trkpt>
+      <trkpt lat="43.81455" lon="7.69589"><ele>525</ele></trkpt>
+      <trkpt lat="43.81457" lon="7.69597"><ele>525</ele></trkpt>
+      <trkpt lat="43.81455" lon="7.69604"><ele>514</ele></trkpt>
+      <trkpt lat="43.81457" lon="7.69608"><ele>514</ele></trkpt>
+      <trkpt lat="43.81454" lon="7.69621"><ele>514</ele></trkpt>
+      <trkpt lat="43.81461" lon="7.69638"><ele>500</ele></trkpt>
+      <trkpt lat="43.81465" lon="7.69644"><ele>500</ele></trkpt>
+      <trkpt lat="43.81463" lon="7.69649"><ele>500</ele></trkpt>
+      <trkpt lat="43.81465" lon="7.69658"><ele>489</ele></trkpt>
+      <trkpt lat="43.81463" lon="7.6966"><ele>489</ele></trkpt>
+      <trkpt lat="43.81456" lon="7.69659"><ele>497</ele></trkpt>
+      <trkpt lat="43.81447" lon="7.69663"><ele>497</ele></trkpt>
+      <trkpt lat="43.81447" lon="7.69666"><ele>497</ele></trkpt>
+      <trkpt lat="43.81454" lon="7.69674"><ele>497</ele></trkpt>
+      <trkpt lat="43.81456" lon="7.69679"><ele>497</ele></trkpt>
+      <trkpt lat="43.81455" lon="7.69684"><ele>485</ele></trkpt>
+      <trkpt lat="43.81448" lon="7.69696"><ele>485</ele></trkpt>
+      <trkpt lat="43.81442" lon="7.69731"><ele>476</ele></trkpt>
+      <trkpt lat="43.81438" lon="7.69738"><ele>471</ele></trkpt>
+      <trkpt lat="43.81437" lon="7.69754"><ele>471</ele></trkpt>
+      <trkpt lat="43.81448" lon="7.69771"><ele>466</ele></trkpt>
+      <trkpt lat="43.81458" lon="7.69779"><ele>466</ele></trkpt>
+      <trkpt lat="43.81466" lon="7.69785"><ele>463</ele></trkpt>
+      <trkpt lat="43.81482" lon="7.69789"><ele>463</ele></trkpt>
+      <trkpt lat="43.81505" lon="7.6976"><ele>461</ele></trkpt>
+      <trkpt lat="43.81509" lon="7.69758"><ele>461</ele></trkpt>
+      <trkpt lat="43.81513" lon="7.69759"><ele>461</ele></trkpt>
+      <trkpt lat="43.81524" lon="7.69766"><ele>455</ele></trkpt>
+      <trkpt lat="43.81531" lon="7.69764"><ele>455</ele></trkpt>
+      <trkpt lat="43.81533" lon="7.69766"><ele>455</ele></trkpt>
+      <trkpt lat="43.81532" lon="7.69774"><ele>455</ele></trkpt>
+      <trkpt lat="43.81536" lon="7.69811"><ele>452</ele></trkpt>
+      <trkpt lat="43.81534" lon="7.69828"><ele>449</ele></trkpt>
+      <trkpt lat="43.8153" lon="7.69841"><ele>449</ele></trkpt>
+      <trkpt lat="43.81536" lon="7.69868"><ele>445</ele></trkpt>
+      <trkpt lat="43.81545" lon="7.6988"><ele>450</ele></trkpt>
+      <trkpt lat="43.81547" lon="7.69885"><ele>450</ele></trkpt>
+      <trkpt lat="43.81532" lon="7.69913"><ele>437</ele></trkpt>
+      <trkpt lat="43.81525" lon="7.69915"><ele>437</ele></trkpt>
+      <trkpt lat="43.81522" lon="7.69918"><ele>437</ele></trkpt>
+      <trkpt lat="43.81522" lon="7.69942"><ele>436</ele></trkpt>
+      <trkpt lat="43.81503" lon="7.69978"><ele>424</ele></trkpt>
+      <trkpt lat="43.8149" lon="7.70016"><ele>422</ele></trkpt>
+      <trkpt lat="43.8148" lon="7.70027"><ele>410</ele></trkpt>
+      <trkpt lat="43.81473" lon="7.70044"><ele>410</ele></trkpt>
+      <trkpt lat="43.81465" lon="7.70051"><ele>410</ele></trkpt>
+      <trkpt lat="43.81457" lon="7.7007"><ele>394</ele></trkpt>
+      <trkpt lat="43.81458" lon="7.70075"><ele>394</ele></trkpt>
+      <trkpt lat="43.81454" lon="7.70093"><ele>394</ele></trkpt>
+      <trkpt lat="43.81455" lon="7.70108"><ele>395</ele></trkpt>
+      <trkpt lat="43.8145" lon="7.70126"><ele>397</ele></trkpt>
+      <trkpt lat="43.81452" lon="7.70133"><ele>397</ele></trkpt>
+      <trkpt lat="43.81457" lon="7.70138"><ele>397</ele></trkpt>
+      <trkpt lat="43.81486" lon="7.70141"><ele>398</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
