@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Sentiero delle 9 Vene</name>
+    <desc>Tratto del percorso Trailforks "Sanremo, Marzocco, Monte Carparo, Seborga, Bandito, nove vene, tubo di San Lorenzo" (km 18,8-19,3), sopra il Passo del Bandito. Quote dal DTM Regione Liguria.</desc>
+    <link href="https://www.trailforks.com/route/sanremo-marzocco-monte-carparo-seborga-bandito-nove-vene-tubo-di-san-lorenzo/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Sentiero delle 9 Vene</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.82370" lon="7.70915"><ele>681</ele></trkpt>
+      <trkpt lat="43.82383" lon="7.70901"><ele>682</ele></trkpt>
+      <trkpt lat="43.82389" lon="7.70907"><ele>684</ele></trkpt>
+      <trkpt lat="43.82398" lon="7.70947"><ele>685</ele></trkpt>
+      <trkpt lat="43.82402" lon="7.70956"><ele>684</ele></trkpt>
+      <trkpt lat="43.82411" lon="7.70966"><ele>683</ele></trkpt>
+      <trkpt lat="43.82418" lon="7.70967"><ele>683</ele></trkpt>
+      <trkpt lat="43.82427" lon="7.70965"><ele>684</ele></trkpt>
+      <trkpt lat="43.82461" lon="7.70990"><ele>684</ele></trkpt>
+      <trkpt lat="43.82469" lon="7.71002"><ele>684</ele></trkpt>
+      <trkpt lat="43.82485" lon="7.71006"><ele>683</ele></trkpt>
+      <trkpt lat="43.82498" lon="7.71015"><ele>684</ele></trkpt>
+      <trkpt lat="43.82502" lon="7.71014"><ele>683</ele></trkpt>
+      <trkpt lat="43.82523" lon="7.71032"><ele>683</ele></trkpt>
+      <trkpt lat="43.82525" lon="7.71048"><ele>680</ele></trkpt>
+      <trkpt lat="43.82522" lon="7.71078"><ele>677</ele></trkpt>
+      <trkpt lat="43.82523" lon="7.71099"><ele>674</ele></trkpt>
+      <trkpt lat="43.82521" lon="7.71103"><ele>673</ele></trkpt>
+      <trkpt lat="43.82523" lon="7.71117"><ele>673</ele></trkpt>
+      <trkpt lat="43.82538" lon="7.71139"><ele>672</ele></trkpt>
+      <trkpt lat="43.82541" lon="7.71156"><ele>670</ele></trkpt>
+      <trkpt lat="43.82538" lon="7.71171"><ele>667</ele></trkpt>
+      <trkpt lat="43.82539" lon="7.71182"><ele>664</ele></trkpt>
+      <trkpt lat="43.82536" lon="7.71224"><ele>662</ele></trkpt>
+      <trkpt lat="43.82540" lon="7.71254"><ele>659</ele></trkpt>
+      <trkpt lat="43.82545" lon="7.71268"><ele>656</ele></trkpt>
+      <trkpt lat="43.82566" lon="7.71297"><ele>652</ele></trkpt>
+      <trkpt lat="43.82573" lon="7.71310"><ele>650</ele></trkpt>
+      <trkpt lat="43.82580" lon="7.71315"><ele>646</ele></trkpt>
+      <trkpt lat="43.82579" lon="7.71357"><ele>644</ele></trkpt>
+      <trkpt lat="43.82589" lon="7.71372"><ele>641</ele></trkpt>
+      <trkpt lat="43.82594" lon="7.71388"><ele>640</ele></trkpt>
+      <trkpt lat="43.82589" lon="7.71387"><ele>638</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
