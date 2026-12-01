@@ -14,6 +14,7 @@ Mappa da portare in giro dei sentieri e-bike/MTB di Monte Nero e dintorni (Bordi
   - La posizione resta sul telefono, non viene inviata a nessuno.
 - **Elenco sentieri** (pannello in basso): ordinati dal più vicino quando il GPS è attivo. Tocca un sentiero per inquadrarlo; l'occhio lo mostra o nasconde.
 - **Confini comunali** (linea grigia tratto-punto, con il nome del comune al centro e, avvicinando la mappa, in piccolo lungo il confine da entrambi i lati): si accendono e spengono dal pulsante dei livelli in basso a destra. Fonte: OpenStreetMap.
+- **Ipotesi di tracciato** (linee sottili a puntini con una lettera, livello attivabile in basso a destra): 6 discese possibili sul versante tra Passo Lisega, Bottazzi e Ospedaletti, calcolate dal modello del terreno della Regione Liguria (DTM 5 m, ed. 2023). Non sono sentieri esistenti: vanno verificate sul posto.
 - **Scarica GPX** e **Apri su komoot** dal fumetto di ogni sentiero.
 - **Funziona senza segnale**: il pulsante con la freccia in giù salva sul telefono la mappa topografica della zona (circa 30 MB, meglio col Wi-Fi). Anche i riquadri già visti restano salvati.
 
@@ -55,9 +56,10 @@ Si apre a tutto schermo come un'app e funziona anche offline.
 - `index.html`, `app.js`, `notes.js`, `style.css`: l'app (Leaflet 1.9.4 in `vendor/`).
 - `sopralluoghi/`: note e foto caricate dall'app (si crea al primo caricamento).
 - `tracks.json`: le tracce usate dalla mappa.
+- `ipotesi.json`, `gpx/ipotesi/`: ipotesi di tracciato dallo studio del terreno.
 - `confini.json`: confini dei comuni della zona (OpenStreetMap, semplificati).
 - `rides.json`: i giri completati (traccia semplificata e statistiche).
 - `gpx/`: le tracce in GPX; `gpx/giri/` i giri completi.
 - `sw.js`, `manifest.webmanifest`: funzionamento offline e installazione.
 
-Mappe: © OpenTopoMap, © OpenStreetMap, © Esri. Confini comunali: © OpenStreetMap (ODbL). Tracce: rilievi personali, komoot e Trailforks.
+Mappe: © OpenTopoMap, © OpenStreetMap, © Esri. Confini comunali: © OpenStreetMap (ODbL). Modello del terreno: Regione Liguria (CC BY 4.0). Tracce: rilievi personali, komoot e Trailforks.

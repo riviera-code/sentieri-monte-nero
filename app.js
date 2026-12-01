@@ -396,6 +396,38 @@ const syncLabels = () => {
 };
 map.on('zoomend', syncLabels); syncLabels();
 
+// ---------- ipotesi di tracciato (studio del terreno, da verificare) ----------
+map.createPane('ipotesi').style.zIndex = 385; // sopra i confini, sotto giri e sentieri
+const ipotesi = L.layerGroup();
+fetch('ipotesi.json').then((r) => r.json()).then((data) => {
+  const opt = { pane: 'ipotesi' };
+  for (const k of data) {
+    const g = L.featureGroup();
+    L.polyline(k.pts, { ...opt, color: '#fff', weight: 6, opacity: 0.7, interactive: false }).addTo(g);
+    const line = L.polyline(k.pts, { ...opt, color: k.color, weight: 3, dashArray: '2 6', lineCap: 'round' }).addTo(g);
+    L.polyline(k.pts, { ...opt, color: '#000', weight: 22, opacity: 0 }).addTo(g);
+    L.marker(k.pts[0], { zIndexOffset: -100, icon: L.divIcon({ className: '', html: `<div class="ipo-pin" style="background:${k.color}">${k.id}</div>`, iconSize: [22, 22], iconAnchor: [11, 11] }) }).addTo(g);
+    g.bindPopup(() => {
+      const d = document.createElement('div');
+      d.className = 'pop';
+      d.innerHTML = `<h4></h4><div class="meta">${fmtKm(k.len)} · ${k.z0} → ${k.z1} m · pendenza media ${String(k.avg).replace('.', ',')}%, max ${k.maxg}%`
+        + `${k.osm ? `<br>${k.osm}% su tracce già mappate in OpenStreetMap` : ''}</div>`
+        + `<div class="ipo-note">Ipotesi calcolata dal modello del terreno: non è un sentiero esistente. Da verificare sul posto, con il permesso dei proprietari.</div>`
+        + `<a href="${k.gpx}" download>Scarica GPX</a>`;
+      d.querySelector('h4').textContent = `Ipotesi ${k.id} · ${k.name}`;
+      return d;
+    }, { autoPanPaddingTopLeft: [10, 80], autoPanPaddingBottomRight: [70, 80] });
+    g.on('popupopen', () => line.setStyle({ weight: 5 }));
+    g.on('popupclose', () => line.setStyle({ weight: 3 }));
+    g.addTo(ipotesi);
+  }
+  layersCtl.addOverlay(ipotesi, 'Ipotesi di tracciato');
+  map.on('overlayadd', (e) => { if (e.layer === ipotesi) map.attributionControl.addAttribution('Ipotesi: DTM © Regione Liguria'); });
+  map.on('overlayremove', (e) => { if (e.layer === ipotesi) map.attributionControl.removeAttribution('Ipotesi: DTM © Regione Liguria'); });
+  if (ls.get('ipotesi', true)) { ipotesi.addTo(map); map.attributionControl.addAttribution('Ipotesi: DTM © Regione Liguria'); }
+}).catch(() => { /* senza ipotesi la mappa funziona lo stesso */ });
+map.on('overlayadd overlayremove', (e) => { if (e.layer === ipotesi) ls.set('ipotesi', e.type === 'overlayadd'); });
+
 fetch('rides.json').then((r) => r.json()).then((data) => {
   rides = data;
   for (const r of rides) drawRide(r);
