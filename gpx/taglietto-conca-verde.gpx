@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Taglietto Conca Verde</name>
+    <desc>Fonte: Trailforks. Verde, singletrack, nei due sensi (zona Dolceacqua).</desc>
+    <link href="https://www.trailforks.com/trails/taglietto-conca-verde/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Taglietto Conca Verde</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.79693" lon="7.65480"/>
+      <trkpt lat="43.79702" lon="7.65485"/>
+      <trkpt lat="43.79719" lon="7.65484"/>
+      <trkpt lat="43.79752" lon="7.65452"/>
+      <trkpt lat="43.79768" lon="7.65441"/>
+      <trkpt lat="43.79779" lon="7.65436"/>
+      <trkpt lat="43.79791" lon="7.65434"/>
+      <trkpt lat="43.79821" lon="7.65424"/>
+      <trkpt lat="43.79865" lon="7.65402"/>
+      <trkpt lat="43.79878" lon="7.65401"/>
+      <trkpt lat="43.79903" lon="7.65403"/>
+      <trkpt lat="43.79925" lon="7.65409"/>
+      <trkpt lat="43.79943" lon="7.65440"/>
+      <trkpt lat="43.79976" lon="7.65513"/>
+      <trkpt lat="43.79981" lon="7.65529"/>
+      <trkpt lat="43.79986" lon="7.65569"/>
+      <trkpt lat="43.79999" lon="7.65626"/>
+      <trkpt lat="43.80019" lon="7.65680"/>
+      <trkpt lat="43.80035" lon="7.65714"/>
+      <trkpt lat="43.80044" lon="7.65724"/>
+    </trkseg>
+  </trk>
+</gpx>

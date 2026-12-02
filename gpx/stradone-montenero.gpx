@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Stradone Montenero</name>
+    <desc>Fonte: Trailforks. Verde, sterrata battuta, nei due sensi (Bordighera).</desc>
+    <link href="https://www.trailforks.com/trails/stradone-montenero/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Stradone Montenero</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.80813" lon="7.68932"/>
+      <trkpt lat="43.80814" lon="7.68932"/>
+      <trkpt lat="43.80810" lon="7.68929"/>
+      <trkpt lat="43.80797" lon="7.68933"/>
+      <trkpt lat="43.80790" lon="7.68932"/>
+      <trkpt lat="43.80762" lon="7.68910"/>
+      <trkpt lat="43.80753" lon="7.68900"/>
+      <trkpt lat="43.80720" lon="7.68839"/>
+      <trkpt lat="43.80674" lon="7.68771"/>
+      <trkpt lat="43.80649" lon="7.68730"/>
+      <trkpt lat="43.80644" lon="7.68715"/>
+      <trkpt lat="43.80640" lon="7.68686"/>
+      <trkpt lat="43.80635" lon="7.68678"/>
+      <trkpt lat="43.80624" lon="7.68680"/>
+      <trkpt lat="43.80607" lon="7.68695"/>
+      <trkpt lat="43.80595" lon="7.68721"/>
+      <trkpt lat="43.80580" lon="7.68742"/>
+      <trkpt lat="43.80571" lon="7.68768"/>
+      <trkpt lat="43.80568" lon="7.68768"/>
+      <trkpt lat="43.80561" lon="7.68760"/>
+      <trkpt lat="43.80540" lon="7.68723"/>
+      <trkpt lat="43.80511" lon="7.68690"/>
+      <trkpt lat="43.80496" lon="7.68694"/>
+      <trkpt lat="43.80479" lon="7.68695"/>
+      <trkpt lat="43.80420" lon="7.68691"/>
+      <trkpt lat="43.80408" lon="7.68686"/>
+      <trkpt lat="43.80391" lon="7.68667"/>
+      <trkpt lat="43.80351" lon="7.68592"/>
+      <trkpt lat="43.80339" lon="7.68540"/>
+      <trkpt lat="43.80337" lon="7.68504"/>
+      <trkpt lat="43.80325" lon="7.68473"/>
+      <trkpt lat="43.80282" lon="7.68445"/>
+      <trkpt lat="43.80266" lon="7.68431"/>
+      <trkpt lat="43.80245" lon="7.68419"/>
+      <trkpt lat="43.80237" lon="7.68430"/>
+      <trkpt lat="43.80235" lon="7.68461"/>
+      <trkpt lat="43.80233" lon="7.68465"/>
+      <trkpt lat="43.80225" lon="7.68465"/>
+      <trkpt lat="43.80205" lon="7.68444"/>
+      <trkpt lat="43.80191" lon="7.68420"/>
+      <trkpt lat="43.80183" lon="7.68396"/>
+      <trkpt lat="43.80179" lon="7.68368"/>
+      <trkpt lat="43.80188" lon="7.68324"/>
+      <trkpt lat="43.80187" lon="7.68316"/>
+      <trkpt lat="43.80181" lon="7.68315"/>
+      <trkpt lat="43.80175" lon="7.68319"/>
+      <trkpt lat="43.80158" lon="7.68341"/>
+      <trkpt lat="43.80149" lon="7.68360"/>
+      <trkpt lat="43.80137" lon="7.68396"/>
+      <trkpt lat="43.80133" lon="7.68398"/>
+      <trkpt lat="43.80129" lon="7.68397"/>
+      <trkpt lat="43.80121" lon="7.68380"/>
+      <trkpt lat="43.80120" lon="7.68360"/>
+      <trkpt lat="43.80113" lon="7.68329"/>
+      <trkpt lat="43.80115" lon="7.68310"/>
+      <trkpt lat="43.80101" lon="7.68272"/>
+      <trkpt lat="43.80102" lon="7.68248"/>
+      <trkpt lat="43.80100" lon="7.68235"/>
+      <trkpt lat="43.80090" lon="7.68223"/>
+      <trkpt lat="43.80072" lon="7.68215"/>
+      <trkpt lat="43.80066" lon="7.68219"/>
+      <trkpt lat="43.80058" lon="7.68235"/>
+      <trkpt lat="43.80046" lon="7.68278"/>
+      <trkpt lat="43.80044" lon="7.68296"/>
+      <trkpt lat="43.80050" lon="7.68360"/>
+      <trkpt lat="43.80044" lon="7.68382"/>
+      <trkpt lat="43.80027" lon="7.68406"/>
+      <trkpt lat="43.80017" lon="7.68428"/>
+      <trkpt lat="43.79991" lon="7.68468"/>
+      <trkpt lat="43.79984" lon="7.68484"/>
+      <trkpt lat="43.79977" lon="7.68509"/>
+      <trkpt lat="43.79972" lon="7.68509"/>
+      <trkpt lat="43.79969" lon="7.68506"/>
+      <trkpt lat="43.79966" lon="7.68496"/>
+      <trkpt lat="43.79966" lon="7.68482"/>
+      <trkpt lat="43.79962" lon="7.68476"/>
+      <trkpt lat="43.79956" lon="7.68476"/>
+      <trkpt lat="43.79947" lon="7.68488"/>
+      <trkpt lat="43.79941" lon="7.68501"/>
+      <trkpt lat="43.79940" lon="7.68551"/>
+      <trkpt lat="43.79936" lon="7.68569"/>
+      <trkpt lat="43.79926" lon="7.68586"/>
+      <trkpt lat="43.79917" lon="7.68593"/>
+      <trkpt lat="43.79907" lon="7.68597"/>
+      <trkpt lat="43.79872" lon="7.68586"/>
+      <trkpt lat="43.79849" lon="7.68584"/>
+      <trkpt lat="43.79840" lon="7.68588"/>
+      <trkpt lat="43.79825" lon="7.68583"/>
+      <trkpt lat="43.79820" lon="7.68579"/>
+      <trkpt lat="43.79815" lon="7.68566"/>
+      <trkpt lat="43.79816" lon="7.68541"/>
+      <trkpt lat="43.79811" lon="7.68511"/>
+      <trkpt lat="43.79807" lon="7.68507"/>
+      <trkpt lat="43.79797" lon="7.68507"/>
+      <trkpt lat="43.79780" lon="7.68521"/>
+      <trkpt lat="43.79771" lon="7.68533"/>
+      <trkpt lat="43.79758" lon="7.68561"/>
+      <trkpt lat="43.79750" lon="7.68569"/>
+      <trkpt lat="43.79721" lon="7.68570"/>
+      <trkpt lat="43.79701" lon="7.68576"/>
+      <trkpt lat="43.79691" lon="7.68575"/>
+      <trkpt lat="43.79677" lon="7.68581"/>
+      <trkpt lat="43.79635" lon="7.68589"/>
+      <trkpt lat="43.79622" lon="7.68586"/>
+      <trkpt lat="43.79596" lon="7.68569"/>
+      <trkpt lat="43.79566" lon="7.68544"/>
+      <trkpt lat="43.79493" lon="7.68506"/>
+      <trkpt lat="43.79482" lon="7.68493"/>
+      <trkpt lat="43.79483" lon="7.68477"/>
+      <trkpt lat="43.79476" lon="7.68461"/>
+      <trkpt lat="43.79460" lon="7.68442"/>
+      <trkpt lat="43.79434" lon="7.68423"/>
+      <trkpt lat="43.79418" lon="7.68408"/>
+      <trkpt lat="43.79384" lon="7.68401"/>
+      <trkpt lat="43.79378" lon="7.68392"/>
+      <trkpt lat="43.79388" lon="7.68350"/>
+      <trkpt lat="43.79395" lon="7.68340"/>
+      <trkpt lat="43.79408" lon="7.68332"/>
+      <trkpt lat="43.79410" lon="7.68326"/>
+      <trkpt lat="43.79409" lon="7.68309"/>
+      <trkpt lat="43.79390" lon="7.68275"/>
+      <trkpt lat="43.79381" lon="7.68267"/>
+      <trkpt lat="43.79376" lon="7.68266"/>
+    </trkseg>
+  </trk>
+</gpx>

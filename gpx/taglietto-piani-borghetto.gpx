@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Taglietto Piani Borghetto</name>
+    <desc>Fonte: Trailforks. Verde, strada sterrata, solo in discesa (zona Dolceacqua).</desc>
+    <link href="https://www.trailforks.com/trails/taglietto-piani-borghetto/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Taglietto Piani Borghetto</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.81034" lon="7.66016"/>
+      <trkpt lat="43.81027" lon="7.66016"/>
+      <trkpt lat="43.80992" lon="7.66031"/>
+      <trkpt lat="43.80983" lon="7.66032"/>
+      <trkpt lat="43.80956" lon="7.66021"/>
+      <trkpt lat="43.80895" lon="7.66014"/>
+      <trkpt lat="43.80845" lon="7.66005"/>
+      <trkpt lat="43.80809" lon="7.65984"/>
+      <trkpt lat="43.80748" lon="7.65937"/>
+      <trkpt lat="43.80742" lon="7.65928"/>
+      <trkpt lat="43.80740" lon="7.65921"/>
+      <trkpt lat="43.80732" lon="7.65906"/>
+      <trkpt lat="43.80713" lon="7.65887"/>
+      <trkpt lat="43.80687" lon="7.65877"/>
+      <trkpt lat="43.80670" lon="7.65864"/>
+      <trkpt lat="43.80651" lon="7.65854"/>
+      <trkpt lat="43.80601" lon="7.65842"/>
+      <trkpt lat="43.80565" lon="7.65829"/>
+      <trkpt lat="43.80534" lon="7.65824"/>
+      <trkpt lat="43.80520" lon="7.65818"/>
+      <trkpt lat="43.80508" lon="7.65808"/>
+      <trkpt lat="43.80489" lon="7.65787"/>
+      <trkpt lat="43.80444" lon="7.65754"/>
+      <trkpt lat="43.80409" lon="7.65720"/>
+      <trkpt lat="43.80397" lon="7.65713"/>
+      <trkpt lat="43.80391" lon="7.65714"/>
+      <trkpt lat="43.80380" lon="7.65725"/>
+      <trkpt lat="43.80339" lon="7.65792"/>
+      <trkpt lat="43.80334" lon="7.65814"/>
+      <trkpt lat="43.80329" lon="7.65857"/>
+      <trkpt lat="43.80321" lon="7.65879"/>
+      <trkpt lat="43.80312" lon="7.65890"/>
+      <trkpt lat="43.80277" lon="7.65918"/>
+      <trkpt lat="43.80274" lon="7.65923"/>
+      <trkpt lat="43.80271" lon="7.65939"/>
+      <trkpt lat="43.80267" lon="7.65939"/>
+      <trkpt lat="43.80245" lon="7.65897"/>
+      <trkpt lat="43.80230" lon="7.65880"/>
+      <trkpt lat="43.80114" lon="7.65784"/>
+      <trkpt lat="43.80095" lon="7.65762"/>
+      <trkpt lat="43.80075" lon="7.65742"/>
+      <trkpt lat="43.80036" lon="7.65717"/>
+      <trkpt lat="43.80033" lon="7.65716"/>
+      <trkpt lat="43.80030" lon="7.65718"/>
+      <trkpt lat="43.80012" lon="7.65752"/>
+      <trkpt lat="43.80007" lon="7.65757"/>
+      <trkpt lat="43.79999" lon="7.65756"/>
+      <trkpt lat="43.79973" lon="7.65736"/>
+      <trkpt lat="43.79953" lon="7.65725"/>
+      <trkpt lat="43.79935" lon="7.65719"/>
+      <trkpt lat="43.79923" lon="7.65720"/>
+      <trkpt lat="43.79914" lon="7.65736"/>
+      <trkpt lat="43.79902" lon="7.65747"/>
+      <trkpt lat="43.79900" lon="7.65755"/>
+      <trkpt lat="43.79900" lon="7.65773"/>
+      <trkpt lat="43.79895" lon="7.65788"/>
+      <trkpt lat="43.79882" lon="7.65814"/>
+      <trkpt lat="43.79859" lon="7.65850"/>
+      <trkpt lat="43.79852" lon="7.65870"/>
+      <trkpt lat="43.79838" lon="7.65899"/>
+      <trkpt lat="43.79830" lon="7.65925"/>
+      <trkpt lat="43.79821" lon="7.65935"/>
+      <trkpt lat="43.79816" lon="7.65967"/>
+      <trkpt lat="43.79811" lon="7.65972"/>
+    </trkseg>
+  </trk>
+</gpx>
