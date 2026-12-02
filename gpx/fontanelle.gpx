@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Fontanelle</name>
+    <desc>Fonte: Trailforks (Bordighera). Singletrack, difficoltà rossa, solo in discesa, a tratti poco visibile. Prosegue Passo Lisega.</desc>
+    <link href="https://www.trailforks.com/trails/fontanelle-497817/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Fontanelle</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.81486" lon="7.70141"><ele>398</ele></trkpt>
+      <trkpt lat="43.81456" lon="7.70184"><ele>388</ele></trkpt>
+      <trkpt lat="43.81451" lon="7.70188"><ele>388</ele></trkpt>
+      <trkpt lat="43.81448" lon="7.70188"><ele>388</ele></trkpt>
+      <trkpt lat="43.81444" lon="7.70196"><ele>388</ele></trkpt>
+      <trkpt lat="43.81441" lon="7.70209"><ele>377</ele></trkpt>
+      <trkpt lat="43.81434" lon="7.70218"><ele>376</ele></trkpt>
+      <trkpt lat="43.81421" lon="7.70230"><ele>377</ele></trkpt>
+      <trkpt lat="43.81414" lon="7.70243"><ele>367</ele></trkpt>
+      <trkpt lat="43.81409" lon="7.70249"><ele>367</ele></trkpt>
+      <trkpt lat="43.81401" lon="7.70254"><ele>362</ele></trkpt>
+      <trkpt lat="43.81396" lon="7.70253"><ele>362</ele></trkpt>
+      <trkpt lat="43.81393" lon="7.70255"><ele>362</ele></trkpt>
+      <trkpt lat="43.81382" lon="7.70270"><ele>357</ele></trkpt>
+      <trkpt lat="43.81379" lon="7.70277"><ele>357</ele></trkpt>
+      <trkpt lat="43.81374" lon="7.70281"><ele>351</ele></trkpt>
+      <trkpt lat="43.81364" lon="7.70283"><ele>351</ele></trkpt>
+      <trkpt lat="43.81359" lon="7.70287"><ele>351</ele></trkpt>
+      <trkpt lat="43.81349" lon="7.70284"><ele>351</ele></trkpt>
+      <trkpt lat="43.81347" lon="7.70285"><ele>348</ele></trkpt>
+      <trkpt lat="43.81342" lon="7.70290"><ele>348</ele></trkpt>
+      <trkpt lat="43.81339" lon="7.70290"><ele>348</ele></trkpt>
+      <trkpt lat="43.81332" lon="7.70294"><ele>349</ele></trkpt>
+      <trkpt lat="43.81324" lon="7.70304"><ele>349</ele></trkpt>
+      <trkpt lat="43.81316" lon="7.70311"><ele>349</ele></trkpt>
+      <trkpt lat="43.81294" lon="7.70327"><ele>352</ele></trkpt>
+      <trkpt lat="43.81281" lon="7.70346"><ele>345</ele></trkpt>
+      <trkpt lat="43.81266" lon="7.70362"><ele>348</ele></trkpt>
+      <trkpt lat="43.81247" lon="7.70388"><ele>340</ele></trkpt>
+      <trkpt lat="43.81237" lon="7.70398"><ele>340</ele></trkpt>
+      <trkpt lat="43.81233" lon="7.70408"><ele>333</ele></trkpt>
+      <trkpt lat="43.81220" lon="7.70421"><ele>333</ele></trkpt>
+      <trkpt lat="43.81207" lon="7.70429"><ele>329</ele></trkpt>
+      <trkpt lat="43.81200" lon="7.70436"><ele>331</ele></trkpt>
+      <trkpt lat="43.81190" lon="7.70440"><ele>331</ele></trkpt>
+      <trkpt lat="43.81179" lon="7.70449"><ele>327</ele></trkpt>
+      <trkpt lat="43.81172" lon="7.70460"><ele>329</ele></trkpt>
+      <trkpt lat="43.81169" lon="7.70462"><ele>329</ele></trkpt>
+      <trkpt lat="43.81147" lon="7.70491"><ele>321</ele></trkpt>
+      <trkpt lat="43.81141" lon="7.70501"><ele>321</ele></trkpt>
+      <trkpt lat="43.81139" lon="7.70508"><ele>321</ele></trkpt>
+      <trkpt lat="43.81121" lon="7.70530"><ele>316</ele></trkpt>
+      <trkpt lat="43.81107" lon="7.70541"><ele>316</ele></trkpt>
+      <trkpt lat="43.81101" lon="7.70551"><ele>316</ele></trkpt>
+      <trkpt lat="43.81099" lon="7.70552"><ele>316</ele></trkpt>
+      <trkpt lat="43.81095" lon="7.70549"><ele>308</ele></trkpt>
+      <trkpt lat="43.81094" lon="7.70540"><ele>305</ele></trkpt>
+      <trkpt lat="43.81082" lon="7.70552"><ele>307</ele></trkpt>
+      <trkpt lat="43.81080" lon="7.70553"><ele>307</ele></trkpt>
+      <trkpt lat="43.81077" lon="7.70552"><ele>307</ele></trkpt>
+      <trkpt lat="43.81076" lon="7.70547"><ele>307</ele></trkpt>
+      <trkpt lat="43.81074" lon="7.70546"><ele>307</ele></trkpt>
+      <trkpt lat="43.81073" lon="7.70538"><ele>305</ele></trkpt>
+      <trkpt lat="43.81070" lon="7.70539"><ele>305</ele></trkpt>
+      <trkpt lat="43.81060" lon="7.70546"><ele>296</ele></trkpt>
+      <trkpt lat="43.81052" lon="7.70556"><ele>296</ele></trkpt>
+      <trkpt lat="43.81035" lon="7.70583"><ele>285</ele></trkpt>
+      <trkpt lat="43.81028" lon="7.70600"><ele>284</ele></trkpt>
+      <trkpt lat="43.81022" lon="7.70603"><ele>284</ele></trkpt>
+      <trkpt lat="43.81014" lon="7.70603"><ele>284</ele></trkpt>
+      <trkpt lat="43.81010" lon="7.70600"><ele>276</ele></trkpt>
+      <trkpt lat="43.81007" lon="7.70600"><ele>275</ele></trkpt>
+      <trkpt lat="43.81000" lon="7.70611"><ele>275</ele></trkpt>
+      <trkpt lat="43.80997" lon="7.70621"><ele>275</ele></trkpt>
+      <trkpt lat="43.80975" lon="7.70622"><ele>265</ele></trkpt>
+      <trkpt lat="43.80973" lon="7.70621"><ele>265</ele></trkpt>
+      <trkpt lat="43.80971" lon="7.70615"><ele>265</ele></trkpt>
+      <trkpt lat="43.80967" lon="7.70612"><ele>265</ele></trkpt>
+      <trkpt lat="43.80947" lon="7.70612"><ele>257</ele></trkpt>
+      <trkpt lat="43.80936" lon="7.70620"><ele>257</ele></trkpt>
+      <trkpt lat="43.80933" lon="7.70619"><ele>257</ele></trkpt>
+      <trkpt lat="43.80920" lon="7.70624"><ele>247</ele></trkpt>
+      <trkpt lat="43.80913" lon="7.70623"><ele>247</ele></trkpt>
+      <trkpt lat="43.80910" lon="7.70625"><ele>247</ele></trkpt>
+      <trkpt lat="43.80903" lon="7.70625"><ele>247</ele></trkpt>
+      <trkpt lat="43.80887" lon="7.70629"><ele>241</ele></trkpt>
+      <trkpt lat="43.80882" lon="7.70632"><ele>241</ele></trkpt>
+      <trkpt lat="43.80870" lon="7.70631"><ele>228</ele></trkpt>
+      <trkpt lat="43.80862" lon="7.70634"><ele>228</ele></trkpt>
+      <trkpt lat="43.80850" lon="7.70634"><ele>228</ele></trkpt>
+      <trkpt lat="43.80838" lon="7.70642"><ele>222</ele></trkpt>
+      <trkpt lat="43.80831" lon="7.70637"><ele>222</ele></trkpt>
+      <trkpt lat="43.80829" lon="7.70633"><ele>222</ele></trkpt>
+      <trkpt lat="43.80826" lon="7.70633"><ele>222</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
