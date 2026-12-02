@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Le Fate</name>
+    <desc>Fonte: Trailforks. Blu, singletrack, prevalentemente in discesa (Sanremo Bike Resort).</desc>
+    <link href="https://www.trailforks.com/trails/le-fate-763231/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Le Fate</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.87574" lon="7.73683"/>
+      <trkpt lat="43.87575" lon="7.73696"/>
+      <trkpt lat="43.87592" lon="7.73712"/>
+      <trkpt lat="43.87598" lon="7.73720"/>
+      <trkpt lat="43.87606" lon="7.73739"/>
+      <trkpt lat="43.87613" lon="7.73764"/>
+      <trkpt lat="43.87612" lon="7.73778"/>
+      <trkpt lat="43.87607" lon="7.73784"/>
+      <trkpt lat="43.87600" lon="7.73782"/>
+      <trkpt lat="43.87582" lon="7.73769"/>
+      <trkpt lat="43.87533" lon="7.73780"/>
+      <trkpt lat="43.87507" lon="7.73773"/>
+      <trkpt lat="43.87510" lon="7.73794"/>
+      <trkpt lat="43.87517" lon="7.73806"/>
+      <trkpt lat="43.87529" lon="7.73811"/>
+      <trkpt lat="43.87544" lon="7.73803"/>
+      <trkpt lat="43.87560" lon="7.73805"/>
+      <trkpt lat="43.87562" lon="7.73807"/>
+      <trkpt lat="43.87547" lon="7.73813"/>
+      <trkpt lat="43.87541" lon="7.73817"/>
+      <trkpt lat="43.87525" lon="7.73822"/>
+      <trkpt lat="43.87523" lon="7.73824"/>
+      <trkpt lat="43.87532" lon="7.73833"/>
+      <trkpt lat="43.87546" lon="7.73831"/>
+      <trkpt lat="43.87550" lon="7.73834"/>
+      <trkpt lat="43.87568" lon="7.73858"/>
+      <trkpt lat="43.87587" lon="7.73890"/>
+      <trkpt lat="43.87598" lon="7.73889"/>
+      <trkpt lat="43.87626" lon="7.73877"/>
+      <trkpt lat="43.87646" lon="7.73861"/>
+      <trkpt lat="43.87650" lon="7.73840"/>
+      <trkpt lat="43.87651" lon="7.73814"/>
+      <trkpt lat="43.87659" lon="7.73797"/>
+      <trkpt lat="43.87656" lon="7.73750"/>
+      <trkpt lat="43.87659" lon="7.73708"/>
+      <trkpt lat="43.87663" lon="7.73701"/>
+      <trkpt lat="43.87661" lon="7.73670"/>
+      <trkpt lat="43.87667" lon="7.73668"/>
+      <trkpt lat="43.87668" lon="7.73664"/>
+      <trkpt lat="43.87683" lon="7.73649"/>
+      <trkpt lat="43.87695" lon="7.73648"/>
+      <trkpt lat="43.87712" lon="7.73644"/>
+      <trkpt lat="43.87728" lon="7.73635"/>
+      <trkpt lat="43.87739" lon="7.73621"/>
+      <trkpt lat="43.87746" lon="7.73595"/>
+      <trkpt lat="43.87747" lon="7.73571"/>
+      <trkpt lat="43.87749" lon="7.73566"/>
+      <trkpt lat="43.87745" lon="7.73552"/>
+      <trkpt lat="43.87745" lon="7.73546"/>
+      <trkpt lat="43.87750" lon="7.73534"/>
+      <trkpt lat="43.87750" lon="7.73525"/>
+      <trkpt lat="43.87760" lon="7.73511"/>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Scoglio dei 40</name>
+    <desc>Fonte: Trailforks. Blu, singletrack (zona Dolceacqua).</desc>
+    <link href="https://www.trailforks.com/trails/scoglio-dei-40/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Scoglio dei 40</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.87276" lon="7.72841"/>
+      <trkpt lat="43.87282" lon="7.72850"/>
+      <trkpt lat="43.87297" lon="7.72866"/>
+      <trkpt lat="43.87312" lon="7.72909"/>
+      <trkpt lat="43.87310" lon="7.72926"/>
+      <trkpt lat="43.87327" lon="7.72946"/>
+      <trkpt lat="43.87344" lon="7.72958"/>
+      <trkpt lat="43.87356" lon="7.72962"/>
+      <trkpt lat="43.87369" lon="7.72971"/>
+      <trkpt lat="43.87371" lon="7.72991"/>
+      <trkpt lat="43.87367" lon="7.73000"/>
+      <trkpt lat="43.87367" lon="7.73026"/>
+      <trkpt lat="43.87378" lon="7.73049"/>
+      <trkpt lat="43.87394" lon="7.73070"/>
+      <trkpt lat="43.87404" lon="7.73103"/>
+      <trkpt lat="43.87404" lon="7.73112"/>
+      <trkpt lat="43.87447" lon="7.73135"/>
+      <trkpt lat="43.87460" lon="7.73130"/>
+      <trkpt lat="43.87468" lon="7.73133"/>
+      <trkpt lat="43.87490" lon="7.73149"/>
+      <trkpt lat="43.87491" lon="7.73154"/>
+      <trkpt lat="43.87489" lon="7.73169"/>
+      <trkpt lat="43.87491" lon="7.73180"/>
+      <trkpt lat="43.87500" lon="7.73197"/>
+      <trkpt lat="43.87514" lon="7.73215"/>
+      <trkpt lat="43.87529" lon="7.73228"/>
+      <trkpt lat="43.87556" lon="7.73245"/>
+      <trkpt lat="43.87580" lon="7.73249"/>
+      <trkpt lat="43.87588" lon="7.73247"/>
+      <trkpt lat="43.87596" lon="7.73250"/>
+      <trkpt lat="43.87612" lon="7.73242"/>
+      <trkpt lat="43.87620" lon="7.73253"/>
+      <trkpt lat="43.87642" lon="7.73255"/>
+      <trkpt lat="43.87664" lon="7.73241"/>
+      <trkpt lat="43.87688" lon="7.73231"/>
+      <trkpt lat="43.87690" lon="7.73221"/>
+      <trkpt lat="43.87692" lon="7.73218"/>
+      <trkpt lat="43.87696" lon="7.73224"/>
+      <trkpt lat="43.87704" lon="7.73246"/>
+      <trkpt lat="43.87708" lon="7.73288"/>
+      <trkpt lat="43.87707" lon="7.73299"/>
+      <trkpt lat="43.87715" lon="7.73325"/>
+      <trkpt lat="43.87733" lon="7.73338"/>
+      <trkpt lat="43.87759" lon="7.73339"/>
+      <trkpt lat="43.87764" lon="7.73341"/>
+      <trkpt lat="43.87774" lon="7.73336"/>
+      <trkpt lat="43.87790" lon="7.73332"/>
+      <trkpt lat="43.87802" lon="7.73321"/>
+      <trkpt lat="43.87809" lon="7.73317"/>
+      <trkpt lat="43.87824" lon="7.73313"/>
+      <trkpt lat="43.87828" lon="7.73315"/>
+      <trkpt lat="43.87835" lon="7.73323"/>
+      <trkpt lat="43.87844" lon="7.73321"/>
+      <trkpt lat="43.87879" lon="7.73321"/>
+      <trkpt lat="43.87906" lon="7.73317"/>
+      <trkpt lat="43.87918" lon="7.73322"/>
+      <trkpt lat="43.87933" lon="7.73324"/>
+      <trkpt lat="43.87946" lon="7.73330"/>
+      <trkpt lat="43.87966" lon="7.73355"/>
+      <trkpt lat="43.87976" lon="7.73380"/>
+      <trkpt lat="43.87988" lon="7.73403"/>
+      <trkpt lat="43.87991" lon="7.73404"/>
+      <trkpt lat="43.87997" lon="7.73401"/>
+      <trkpt lat="43.88012" lon="7.73406"/>
+      <trkpt lat="43.88024" lon="7.73404"/>
+      <trkpt lat="43.88043" lon="7.73396"/>
+      <trkpt lat="43.88076" lon="7.73393"/>
+      <trkpt lat="43.88082" lon="7.73391"/>
+      <trkpt lat="43.88089" lon="7.73392"/>
+      <trkpt lat="43.88102" lon="7.73401"/>
+      <trkpt lat="43.88108" lon="7.73403"/>
+      <trkpt lat="43.88137" lon="7.73379"/>
+      <trkpt lat="43.88149" lon="7.73376"/>
+      <trkpt lat="43.88158" lon="7.73347"/>
+      <trkpt lat="43.88163" lon="7.73338"/>
+      <trkpt lat="43.88175" lon="7.73332"/>
+      <trkpt lat="43.88198" lon="7.73338"/>
+      <trkpt lat="43.88202" lon="7.73337"/>
+      <trkpt lat="43.88221" lon="7.73298"/>
+      <trkpt lat="43.88232" lon="7.73288"/>
+      <trkpt lat="43.88256" lon="7.73278"/>
+      <trkpt lat="43.88274" lon="7.73267"/>
+      <trkpt lat="43.88285" lon="7.73254"/>
+      <trkpt lat="43.88299" lon="7.73249"/>
+      <trkpt lat="43.88319" lon="7.73228"/>
+      <trkpt lat="43.88335" lon="7.73225"/>
+      <trkpt lat="43.88346" lon="7.73236"/>
+    </trkseg>
+  </trk>
+</gpx>
