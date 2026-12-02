@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>San Pancrazy</name>
+    <desc>Fonte: Trailforks. Blu, singletrack, prevalentemente in discesa (zona Dolceacqua).</desc>
+    <link href="https://www.trailforks.com/trails/san-pancrazy/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>San Pancrazy</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.86274" lon="7.71478"/>
+      <trkpt lat="43.86266" lon="7.71467"/>
+      <trkpt lat="43.86265" lon="7.71453"/>
+      <trkpt lat="43.86267" lon="7.71437"/>
+      <trkpt lat="43.86267" lon="7.71419"/>
+      <trkpt lat="43.86261" lon="7.71399"/>
+      <trkpt lat="43.86249" lon="7.71381"/>
+      <trkpt lat="43.86230" lon="7.71362"/>
+      <trkpt lat="43.86224" lon="7.71351"/>
+      <trkpt lat="43.86217" lon="7.71308"/>
+      <trkpt lat="43.86216" lon="7.71244"/>
+      <trkpt lat="43.86212" lon="7.71214"/>
+      <trkpt lat="43.86194" lon="7.71167"/>
+      <trkpt lat="43.86185" lon="7.71151"/>
+      <trkpt lat="43.86176" lon="7.71129"/>
+      <trkpt lat="43.86173" lon="7.71109"/>
+      <trkpt lat="43.86172" lon="7.71085"/>
+      <trkpt lat="43.86175" lon="7.71042"/>
+      <trkpt lat="43.86170" lon="7.71028"/>
+      <trkpt lat="43.86169" lon="7.70994"/>
+      <trkpt lat="43.86174" lon="7.70948"/>
+      <trkpt lat="43.86205" lon="7.70874"/>
+      <trkpt lat="43.86223" lon="7.70838"/>
+      <trkpt lat="43.86255" lon="7.70781"/>
+      <trkpt lat="43.86286" lon="7.70730"/>
+      <trkpt lat="43.86301" lon="7.70700"/>
+      <trkpt lat="43.86306" lon="7.70686"/>
+      <trkpt lat="43.86306" lon="7.70644"/>
+      <trkpt lat="43.86310" lon="7.70597"/>
+      <trkpt lat="43.86308" lon="7.70568"/>
+      <trkpt lat="43.86297" lon="7.70509"/>
+      <trkpt lat="43.86296" lon="7.70448"/>
+      <trkpt lat="43.86300" lon="7.70424"/>
+      <trkpt lat="43.86307" lon="7.70404"/>
+      <trkpt lat="43.86317" lon="7.70384"/>
+      <trkpt lat="43.86330" lon="7.70371"/>
+      <trkpt lat="43.86355" lon="7.70365"/>
+      <trkpt lat="43.86369" lon="7.70355"/>
+      <trkpt lat="43.86397" lon="7.70309"/>
+      <trkpt lat="43.86405" lon="7.70292"/>
+      <trkpt lat="43.86410" lon="7.70256"/>
+      <trkpt lat="43.86422" lon="7.70191"/>
+      <trkpt lat="43.86425" lon="7.70162"/>
+      <trkpt lat="43.86421" lon="7.70066"/>
+      <trkpt lat="43.86426" lon="7.70035"/>
+      <trkpt lat="43.86441" lon="7.69973"/>
+      <trkpt lat="43.86456" lon="7.69924"/>
+      <trkpt lat="43.86467" lon="7.69894"/>
+      <trkpt lat="43.86480" lon="7.69874"/>
+      <trkpt lat="43.86495" lon="7.69863"/>
+      <trkpt lat="43.86509" lon="7.69865"/>
+      <trkpt lat="43.86533" lon="7.69855"/>
+      <trkpt lat="43.86547" lon="7.69832"/>
+      <trkpt lat="43.86580" lon="7.69793"/>
+      <trkpt lat="43.86593" lon="7.69773"/>
+      <trkpt lat="43.86608" lon="7.69749"/>
+      <trkpt lat="43.86628" lon="7.69707"/>
+      <trkpt lat="43.86637" lon="7.69693"/>
+      <trkpt lat="43.86669" lon="7.69687"/>
+      <trkpt lat="43.86688" lon="7.69687"/>
+      <trkpt lat="43.86704" lon="7.69683"/>
+      <trkpt lat="43.86748" lon="7.69679"/>
+      <trkpt lat="43.86762" lon="7.69662"/>
+      <trkpt lat="43.86785" lon="7.69607"/>
+      <trkpt lat="43.86793" lon="7.69580"/>
+      <trkpt lat="43.86798" lon="7.69547"/>
+      <trkpt lat="43.86807" lon="7.69525"/>
+      <trkpt lat="43.86820" lon="7.69504"/>
+      <trkpt lat="43.86833" lon="7.69466"/>
+      <trkpt lat="43.86834" lon="7.69437"/>
+      <trkpt lat="43.86825" lon="7.69407"/>
+      <trkpt lat="43.86798" lon="7.69373"/>
+      <trkpt lat="43.86778" lon="7.69328"/>
+      <trkpt lat="43.86769" lon="7.69280"/>
+      <trkpt lat="43.86764" lon="7.69241"/>
+      <trkpt lat="43.86735" lon="7.69181"/>
+      <trkpt lat="43.86726" lon="7.69154"/>
+      <trkpt lat="43.86712" lon="7.69129"/>
+      <trkpt lat="43.86703" lon="7.69105"/>
+      <trkpt lat="43.86692" lon="7.69043"/>
+      <trkpt lat="43.86686" lon="7.69030"/>
+      <trkpt lat="43.86677" lon="7.69019"/>
+      <trkpt lat="43.86665" lon="7.69010"/>
+      <trkpt lat="43.86660" lon="7.68999"/>
+      <trkpt lat="43.86661" lon="7.68975"/>
+      <trkpt lat="43.86666" lon="7.68943"/>
+      <trkpt lat="43.86664" lon="7.68917"/>
+      <trkpt lat="43.86659" lon="7.68884"/>
+      <trkpt lat="43.86652" lon="7.68862"/>
+      <trkpt lat="43.86650" lon="7.68830"/>
+      <trkpt lat="43.86644" lon="7.68801"/>
+      <trkpt lat="43.86635" lon="7.68774"/>
+      <trkpt lat="43.86628" lon="7.68690"/>
+      <trkpt lat="43.86629" lon="7.68604"/>
+      <trkpt lat="43.86622" lon="7.68559"/>
+      <trkpt lat="43.86620" lon="7.68519"/>
+      <trkpt lat="43.86626" lon="7.68445"/>
+      <trkpt lat="43.86624" lon="7.68412"/>
+      <trkpt lat="43.86627" lon="7.68396"/>
+      <trkpt lat="43.86633" lon="7.68374"/>
+      <trkpt lat="43.86672" lon="7.68308"/>
+      <trkpt lat="43.86697" lon="7.68259"/>
+      <trkpt lat="43.86715" lon="7.68240"/>
+      <trkpt lat="43.86722" lon="7.68229"/>
+      <trkpt lat="43.86732" lon="7.68202"/>
+      <trkpt lat="43.86735" lon="7.68179"/>
+      <trkpt lat="43.86724" lon="7.68109"/>
+      <trkpt lat="43.86724" lon="7.68073"/>
+      <trkpt lat="43.86732" lon="7.68047"/>
+      <trkpt lat="43.86734" lon="7.68015"/>
+      <trkpt lat="43.86731" lon="7.67999"/>
+      <trkpt lat="43.86726" lon="7.67984"/>
+      <trkpt lat="43.86717" lon="7.67973"/>
+      <trkpt lat="43.86710" lon="7.67957"/>
+    </trkseg>
+  </trk>
+</gpx>
