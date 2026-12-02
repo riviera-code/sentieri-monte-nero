@@ -14,7 +14,7 @@ Mappa da portare in giro dei sentieri e-bike/MTB di Monte Nero e dintorni (Bordi
   - La posizione resta sul telefono, non viene inviata a nessuno.
 - **Elenco sentieri** (pannello in basso): ordinati dal più vicino quando il GPS è attivo. Tocca un sentiero per inquadrarlo; l'occhio lo mostra o nasconde.
 - **Confini comunali** (linea grigia tratto-punto, con il nome del comune al centro e, avvicinando la mappa, in piccolo lungo il confine da entrambi i lati): si accendono e spengono dal pulsante dei livelli in basso a destra. Fonte: OpenStreetMap.
-- **Ipotesi di tracciato** (linee sottili a puntini con una lettera, livello attivabile in basso a destra, elenco in fondo alla scheda Sentieri): 4 discese possibili sul versante tra la dorsale di Colla di Montenero e il giro del 01.12.26, calcolate dal modello del terreno della Regione Liguria (DTM 5 m, ed. 2023). Non sono sentieri esistenti: vanno verificate sul posto.
+- **Ipotesi di tracciato** (linee sottili a puntini con una lettera; all'apertura sono spente, si accendono dal pulsante dei livelli o con l'occhio in fondo alla scheda Sentieri): 4 discese possibili sul versante tra la dorsale di Colla di Montenero e il giro del 01.12.26, calcolate dal modello del terreno della Regione Liguria (DTM 5 m, ed. 2023). Non sono sentieri esistenti: vanno verificate sul posto.
 - **Nascondi** dal fumetto di ogni sentiero, giro o ipotesi; si rimostra dall'elenco con l'occhio.
 - **Coordinate**: tasto destro sul computer, o pressione lunga sul telefono, su un punto della mappa: compaiono latitudine e longitudine con il pulsante **Copia** e il link a Google Maps.
 - **+ e −** in basso a sinistra per ingrandire e rimpicciolire.
@@ -23,7 +23,7 @@ Mappa da portare in giro dei sentieri e-bike/MTB di Monte Nero e dintorni (Bordi
 
 ## Giri completati
 
-Scheda **Giri** nel pannello in basso: le uscite registrate, con data, orari, km, dislivello e tempo in movimento. Sulla mappa sono tratteggiate e stanno sotto i sentieri; l'occhio le nasconde. Non contano per "Sei su…".
+Scheda **Giri** nel pannello in basso: le uscite registrate, con data, orari, km, dislivello e tempo in movimento. Sulla mappa sono tratteggiate e stanno sotto i sentieri. All'apertura sono nascoste: le accendi con l'occhio. Non contano per "Sei su…".
 
 - 01.12.26 · **Ospedaletti - Monte Nero - Vallebona**: 33,9 km, ↑ 1146 m.
 - 23.11.26 · **Monte Carparo - Bordighera**: 40,9 km, ↑ 1499 m.

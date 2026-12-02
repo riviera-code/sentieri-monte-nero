@@ -119,11 +119,15 @@ function drawTrack(t) {
   if (!hidden.has(t.id)) g.addTo(group);
 }
 
+// I giri partono nascosti: si ricordano quelli che hai acceso.
+const shownRides = new Set(ls.get('giri-visibili', []));
+const isHidden = (t) => (t.ride ? !shownRides.has(t.id) : hidden.has(t.id));
 function setHidden(t, hide) {
   const g = t.ride ? rideGroup : t.ipo ? ipotesi : group;
-  if (hide) { hidden.add(t.id); g.removeLayer(t.group); }
-  else { hidden.delete(t.id); g.addLayer(t.group); }
-  ls.set('hidden', [...hidden]);
+  if (t.ipo && !hide && !map.hasLayer(ipotesi)) showIpotesi(true);
+  if (hide) g.removeLayer(t.group); else g.addLayer(t.group);
+  if (t.ride) { if (hide) shownRides.delete(t.id); else shownRides.add(t.id); ls.set('giri-visibili', [...shownRides]); }
+  else { if (hide) hidden.add(t.id); else hidden.delete(t.id); ls.set('hidden', [...hidden]); }
   if (t.ride) renderRides(); else renderList();
 }
 
@@ -159,7 +163,7 @@ function drawRide(r) {
   g.on('popupopen', () => r.line.setStyle({ weight: 7 }));
   g.on('popupclose', () => r.line.setStyle({ weight: 4 }));
   r.group = g;
-  if (!hidden.has(r.id)) g.addTo(rideGroup);
+  if (!isHidden(r)) g.addTo(rideGroup);
 }
 
 function renderRides() {
@@ -169,21 +173,21 @@ function renderRides() {
   if (!rides.length) { box.innerHTML = '<div class="empty">Nessun giro ancora.</div>'; return; }
   for (const r of rides) {
     const row = document.createElement('div');
-    const off = hidden.has(r.id);
+    const off = isHidden(r);
     row.className = 'row' + (off ? ' off' : '');
     row.innerHTML = `<span class="sw dash" style="color:${r.color}"></span>
       <span class="txt"><div class="name"></div><div class="meta">${rideDate(r.date)} · ${fmtKm(r.len)} · ↑${r.up} m</div></span>
       <button class="eye" aria-label="${off ? 'Mostra' : 'Nascondi'} ${r.name}">${off ? eyeOff : eyeOn}</button>`;
     row.querySelector('.name').textContent = r.name;
     row.addEventListener('click', () => focusTrack(r));
-    row.querySelector('.eye').addEventListener('click', (e) => { e.stopPropagation(); setHidden(r, !hidden.has(r.id)); });
+    row.querySelector('.eye').addEventListener('click', (e) => { e.stopPropagation(); setHidden(r, !isHidden(r)); });
     box.appendChild(row);
   }
 }
 
 function focusTrack(t) {
-  if (hidden.has(t.id)) setHidden(t, false);
-  if (t.ipo && !map.hasLayer(ipotesi)) ipotesi.addTo(map);
+  if (isHidden(t)) setHidden(t, false);
+  if (t.ipo && !map.hasLayer(ipotesi)) showIpotesi(true);
   closeSheet();
   map.fitBounds(t.line.getBounds(), { paddingTopLeft: [20, 80], paddingBottomRight: [70, 90] });
   setTimeout(() => t.group.openPopup(t.line.getCenter()), 300);
@@ -225,7 +229,7 @@ function renderList() {
     h.textContent = 'Ipotesi di tracciato (da verificare)';
     list.appendChild(h);
     for (const k of ipos) {
-      const off = hidden.has(k.id);
+      const off = hidden.has(k.id) || !map.hasLayer(ipotesi);
       const row = document.createElement('div');
       row.className = 'row' + (off ? ' off' : '');
       row.innerHTML = `<span class="sw dots" style="color:${k.color}"></span>
@@ -233,7 +237,7 @@ function renderList() {
         <button class="eye" aria-label="${off ? 'Mostra' : 'Nascondi'} ipotesi ${k.letter}">${off ? eyeOff : eyeOn}</button>`;
       row.querySelector('.name').textContent = `${k.letter} · ${k.name}`;
       row.addEventListener('click', () => focusTrack(k));
-      row.querySelector('.eye').addEventListener('click', (e) => { e.stopPropagation(); setHidden(k, !hidden.has(k.id)); });
+      row.querySelector('.eye').addEventListener('click', (e) => { e.stopPropagation(); setHidden(k, !(hidden.has(k.id) || !map.hasLayer(ipotesi))); });
       list.appendChild(row);
     }
   }
@@ -472,9 +476,16 @@ fetch('ipotesi.json').then((r) => r.json()).then((data) => {
   layersCtl.addOverlay(ipotesi, 'Ipotesi di tracciato');
   map.on('overlayadd', (e) => { if (e.layer === ipotesi) map.attributionControl.addAttribution('Ipotesi: DTM © Regione Liguria'); });
   map.on('overlayremove', (e) => { if (e.layer === ipotesi) map.attributionControl.removeAttribution('Ipotesi: DTM © Regione Liguria'); });
-  if (ls.get('ipotesi', true)) { ipotesi.addTo(map); map.attributionControl.addAttribution('Ipotesi: DTM © Regione Liguria'); }
+  if (ls.get('ipotesi', false)) showIpotesi(true);
 }).catch(() => { /* senza ipotesi la mappa funziona lo stesso */ });
-map.on('overlayadd overlayremove', (e) => { if (e.layer === ipotesi) ls.set('ipotesi', e.type === 'overlayadd'); });
+map.on('overlayadd overlayremove', (e) => { if (e.layer === ipotesi) { ls.set('ipotesi', e.type === 'overlayadd'); renderList(); } });
+// Le ipotesi partono spente; si accendono dai livelli o dall'occhio nell'elenco.
+function showIpotesi(on) {
+  // il controllo dei livelli rilancia overlayadd/overlayremove: lì si aggiornano credito e memoria
+  if (on && !map.hasLayer(ipotesi)) ipotesi.addTo(map);
+  if (!on && map.hasLayer(ipotesi)) map.removeLayer(ipotesi);
+  ls.set('ipotesi', on);
+}
 
 fetch('rides.json').then((r) => r.json()).then((data) => {
   rides = data;
