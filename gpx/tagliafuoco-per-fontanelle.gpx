@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Tagliafuoco per Fontanelle</name>
+    <desc>Fonte: Trailforks. Blu, singletrack, nei due sensi (Coldirodi).</desc>
+    <link href="https://www.trailforks.com/trails/tagliafuoco-per-fontanelle/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Tagliafuoco per Fontanelle</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.81741" lon="7.70856"/>
+      <trkpt lat="43.81739" lon="7.70852"/>
+      <trkpt lat="43.81776" lon="7.70819"/>
+      <trkpt lat="43.81786" lon="7.70816"/>
+      <trkpt lat="43.81796" lon="7.70803"/>
+      <trkpt lat="43.81801" lon="7.70791"/>
+      <trkpt lat="43.81802" lon="7.70778"/>
+      <trkpt lat="43.81799" lon="7.70764"/>
+      <trkpt lat="43.81798" lon="7.70749"/>
+      <trkpt lat="43.81803" lon="7.70743"/>
+      <trkpt lat="43.81819" lon="7.70734"/>
+      <trkpt lat="43.81835" lon="7.70719"/>
+      <trkpt lat="43.81841" lon="7.70711"/>
+      <trkpt lat="43.81848" lon="7.70693"/>
+      <trkpt lat="43.81863" lon="7.70673"/>
+      <trkpt lat="43.81864" lon="7.70668"/>
+      <trkpt lat="43.81860" lon="7.70649"/>
+      <trkpt lat="43.81849" lon="7.70636"/>
+      <trkpt lat="43.81837" lon="7.70617"/>
+      <trkpt lat="43.81828" lon="7.70607"/>
+      <trkpt lat="43.81821" lon="7.70593"/>
+      <trkpt lat="43.81819" lon="7.70580"/>
+      <trkpt lat="43.81821" lon="7.70554"/>
+      <trkpt lat="43.81820" lon="7.70546"/>
+      <trkpt lat="43.81814" lon="7.70529"/>
+      <trkpt lat="43.81810" lon="7.70524"/>
+      <trkpt lat="43.81791" lon="7.70514"/>
+      <trkpt lat="43.81779" lon="7.70510"/>
+      <trkpt lat="43.81773" lon="7.70510"/>
+      <trkpt lat="43.81762" lon="7.70506"/>
+      <trkpt lat="43.81752" lon="7.70499"/>
+      <trkpt lat="43.81732" lon="7.70493"/>
+      <trkpt lat="43.81728" lon="7.70488"/>
+      <trkpt lat="43.81722" lon="7.70468"/>
+      <trkpt lat="43.81710" lon="7.70451"/>
+      <trkpt lat="43.81687" lon="7.70427"/>
+      <trkpt lat="43.81663" lon="7.70417"/>
+      <trkpt lat="43.81659" lon="7.70414"/>
+      <trkpt lat="43.81656" lon="7.70407"/>
+      <trkpt lat="43.81657" lon="7.70403"/>
+      <trkpt lat="43.81666" lon="7.70392"/>
+      <trkpt lat="43.81683" lon="7.70377"/>
+      <trkpt lat="43.81695" lon="7.70362"/>
+      <trkpt lat="43.81699" lon="7.70351"/>
+      <trkpt lat="43.81701" lon="7.70337"/>
+      <trkpt lat="43.81708" lon="7.70320"/>
+      <trkpt lat="43.81709" lon="7.70306"/>
+      <trkpt lat="43.81706" lon="7.70296"/>
+      <trkpt lat="43.81703" lon="7.70292"/>
+      <trkpt lat="43.81685" lon="7.70280"/>
+      <trkpt lat="43.81663" lon="7.70256"/>
+      <trkpt lat="43.81653" lon="7.70249"/>
+      <trkpt lat="43.81640" lon="7.70235"/>
+      <trkpt lat="43.81628" lon="7.70238"/>
+      <trkpt lat="43.81612" lon="7.70232"/>
+      <trkpt lat="43.81609" lon="7.70227"/>
+      <trkpt lat="43.81605" lon="7.70174"/>
+      <trkpt lat="43.81606" lon="7.70170"/>
+      <trkpt lat="43.81605" lon="7.70164"/>
+      <trkpt lat="43.81609" lon="7.70151"/>
+      <trkpt lat="43.81605" lon="7.70148"/>
+      <trkpt lat="43.81604" lon="7.70145"/>
+      <trkpt lat="43.81595" lon="7.70143"/>
+      <trkpt lat="43.81588" lon="7.70138"/>
+      <trkpt lat="43.81579" lon="7.70135"/>
+      <trkpt lat="43.81570" lon="7.70125"/>
+      <trkpt lat="43.81548" lon="7.70121"/>
+      <trkpt lat="43.81526" lon="7.70123"/>
+      <trkpt lat="43.81516" lon="7.70128"/>
+      <trkpt lat="43.81510" lon="7.70134"/>
+      <trkpt lat="43.81486" lon="7.70141"/>
+    </trkseg>
+  </trk>
+</gpx>

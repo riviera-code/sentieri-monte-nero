@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Tagliafuoco Ospedaletti II</name>
+    <desc>Fonte: Trailforks. Blu, singletrack, nei due sensi (Sanremo Bike Resort).</desc>
+    <link href="https://www.trailforks.com/trails/tagliafuoco-ospedaletti-ii/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Tagliafuoco Ospedaletti II</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.81724" lon="7.70888"/>
+      <trkpt lat="43.81717" lon="7.70873"/>
+      <trkpt lat="43.81711" lon="7.70869"/>
+      <trkpt lat="43.81703" lon="7.70872"/>
+      <trkpt lat="43.81692" lon="7.70887"/>
+      <trkpt lat="43.81687" lon="7.70890"/>
+      <trkpt lat="43.81675" lon="7.70892"/>
+      <trkpt lat="43.81650" lon="7.70891"/>
+      <trkpt lat="43.81629" lon="7.70896"/>
+      <trkpt lat="43.81622" lon="7.70894"/>
+      <trkpt lat="43.81612" lon="7.70886"/>
+      <trkpt lat="43.81606" lon="7.70886"/>
+      <trkpt lat="43.81601" lon="7.70892"/>
+      <trkpt lat="43.81584" lon="7.70924"/>
+      <trkpt lat="43.81553" lon="7.70964"/>
+      <trkpt lat="43.81545" lon="7.70970"/>
+      <trkpt lat="43.81536" lon="7.70972"/>
+      <trkpt lat="43.81509" lon="7.70968"/>
+      <trkpt lat="43.81480" lon="7.70968"/>
+      <trkpt lat="43.81438" lon="7.70963"/>
+      <trkpt lat="43.81427" lon="7.70963"/>
+      <trkpt lat="43.81411" lon="7.70971"/>
+      <trkpt lat="43.81380" lon="7.70997"/>
+      <trkpt lat="43.81367" lon="7.71006"/>
+      <trkpt lat="43.81325" lon="7.71021"/>
+      <trkpt lat="43.81300" lon="7.71027"/>
+      <trkpt lat="43.81285" lon="7.71033"/>
+      <trkpt lat="43.81277" lon="7.71030"/>
+      <trkpt lat="43.81266" lon="7.71018"/>
+      <trkpt lat="43.81260" lon="7.71015"/>
+      <trkpt lat="43.81209" lon="7.71012"/>
+      <trkpt lat="43.81187" lon="7.71002"/>
+      <trkpt lat="43.81167" lon="7.71000"/>
+      <trkpt lat="43.81159" lon="7.71001"/>
+    </trkseg>
+  </trk>
+</gpx>
