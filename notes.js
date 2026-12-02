@@ -194,7 +194,7 @@ function renderNotes() {
   const box = $('#notes-list');
   box.textContent = '';
   if (!notes.length) {
-    box.innerHTML = `<div class="empty">Nessuna nota ancora.${canEdit() ? '<br>Tocca il pulsante verde con la fotocamera per salvare una nota o una foto nel punto in cui sei, oppure tieni premuto un punto della mappa.' : ''}</div>`;
+    box.innerHTML = `<div class="empty">Nessuna nota ancora.${canEdit() ? '<br>Tocca il pulsante verde con la fotocamera per salvare una nota o una foto nel punto in cui sei, oppure tieni premuto un punto della mappa e scegli «Nuova nota qui».' : ''}</div>`;
     return;
   }
   for (const n of [...notes].sort((a, b) => b.created - a.created)) {
@@ -314,7 +314,7 @@ $('#note-delete').addEventListener('click', async () => {
 });
 
 $('#btn-note').addEventListener('click', () => openForm(null));
-map.on('contextmenu', (e) => { if (canEdit()) openForm(null, e.latlng); });
+// tasto destro / pressione lunga: fumetto con le coordinate (app.js), da lì anche "Nuova nota qui"
 
 // ---------- visualizzatore foto ----------
 const viewer = $('#viewer');

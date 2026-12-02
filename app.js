@@ -485,3 +485,35 @@ fetch('rides.json').then((r) => r.json()).then((data) => {
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
+
+// ---------- coordinate: tasto destro o pressione lunga ----------
+const coordPopup = L.popup({ className: 'coord-pop', autoPanPaddingTopLeft: [10, 80], autoPanPaddingBottomRight: [70, 80] });
+function copyText(txt, btn) {
+  const done = () => { btn.textContent = 'Copiate'; setTimeout(() => { btn.textContent = 'Copia'; }, 1500); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, () => fallback());
+  else fallback();
+  function fallback() {
+    const ta = document.createElement('textarea'); ta.value = txt; ta.setAttribute('readonly', ''); ta.style.position = 'absolute'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch { btn.textContent = 'Seleziona e copia'; }
+    ta.remove();
+  }
+}
+map.on('contextmenu', (e) => {
+  const lat = e.latlng.lat.toFixed(5), lng = e.latlng.lng.toFixed(5);
+  const txt = `${lat}, ${lng}`;
+  const d = document.createElement('div');
+  d.className = 'pop';
+  d.innerHTML = `<div class="meta">Coordinate (gradi decimali)</div>
+    <div class="coord"><input readonly value="${txt}" aria-label="Coordinate"><button type="button" class="copy">Copia</button></div>
+    <a href="https://www.google.com/maps/search/?api=1&query=${lat},${lng}" target="_blank" rel="noopener">Apri in Google Maps</a>`;
+  d.querySelector('input').addEventListener('focus', (ev) => ev.target.select());
+  d.querySelector('.copy').addEventListener('click', (ev) => copyText(txt, ev.target));
+  if (typeof canEdit === 'function' && canEdit() && typeof openForm === 'function') {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'hide-btn'; b.textContent = 'Nuova nota qui';
+    b.addEventListener('click', () => { map.closePopup(); openForm(null, e.latlng); });
+    d.appendChild(b);
+  }
+  coordPopup.setLatLng(e.latlng).setContent(d).openOn(map);
+});

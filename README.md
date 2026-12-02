@@ -16,6 +16,7 @@ Mappa da portare in giro dei sentieri e-bike/MTB di Monte Nero e dintorni (Bordi
 - **Confini comunali** (linea grigia tratto-punto, con il nome del comune al centro e, avvicinando la mappa, in piccolo lungo il confine da entrambi i lati): si accendono e spengono dal pulsante dei livelli in basso a destra. Fonte: OpenStreetMap.
 - **Ipotesi di tracciato** (linee sottili a puntini con una lettera, livello attivabile in basso a destra, elenco in fondo alla scheda Sentieri): 4 discese possibili sul versante tra la dorsale di Colla di Montenero e il giro del 01.12.26, calcolate dal modello del terreno della Regione Liguria (DTM 5 m, ed. 2023). Non sono sentieri esistenti: vanno verificate sul posto.
 - **Nascondi** dal fumetto di ogni sentiero, giro o ipotesi; si rimostra dall'elenco con l'occhio.
+- **Coordinate**: tasto destro sul computer, o pressione lunga sul telefono, su un punto della mappa: compaiono latitudine e longitudine con il pulsante **Copia** e il link a Google Maps.
 - **+ e −** in basso a sinistra per ingrandire e rimpicciolire.
 - **Scarica GPX** e **Apri su komoot** dal fumetto di ogni sentiero.
 - **Funziona senza segnale**: il pulsante con la freccia in giù salva sul telefono la mappa topografica della zona (circa 30 MB, meglio col Wi-Fi). Anche i riquadri già visti restano salvati.
@@ -32,7 +33,7 @@ Scheda **Giri** nel pannello in basso: le uscite registrate, con data, orari, km
 
 Sono **pubbliche**: chiunque apre la mappa le vede (segnaposto con icona, scheda *Note* nel pannello in basso). Solo chi ha collegato una chiave GitHub può aggiungerle.
 
-- **Pulsante verde con la fotocamera**: nuova nota nel punto in cui sei (posizione GPS). Oppure **tieni premuto** un punto della mappa per metterla lì.
+- **Pulsante verde con la fotocamera**: nuova nota nel punto in cui sei (posizione GPS). Oppure tieni premuto un punto della mappa (o tasto destro) e scegli **Nuova nota qui**.
 - Tipo (Nota, Problema, Bivio, Acqua, Panorama, Da sistemare), testo e foto (scattate al momento o dalla galleria). Le foto vengono ridimensionate (max 1600 px) prima del caricamento.
 - **Senza segnale**: la nota si salva sul telefono e si carica da sola sul sito appena torna la rete (⏳ = da caricare).
 - Dal fumetto: **Modifica**, **Sposta** (trascina il segnaposto), **Portami qui** (navigazione con Google Maps).
