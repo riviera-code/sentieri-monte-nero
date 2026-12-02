@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Api Trail</name>
+    <desc>Fonte: Trailforks (Bordighera). Singletrack, difficoltà blu, percorribile nei due sensi.</desc>
+    <link href="https://www.trailforks.com/trails/api-trail/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Api Trail</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.82572" lon="7.70833"><ele>702</ele></trkpt>
+      <trkpt lat="43.82578" lon="7.70828"><ele>702</ele></trkpt>
+      <trkpt lat="43.82628" lon="7.70741"><ele>689</ele></trkpt>
+      <trkpt lat="43.82634" lon="7.70728"><ele>691</ele></trkpt>
+      <trkpt lat="43.82644" lon="7.70691"><ele>689</ele></trkpt>
+      <trkpt lat="43.82638" lon="7.70663"><ele>685</ele></trkpt>
+      <trkpt lat="43.82625" lon="7.70638"><ele>678</ele></trkpt>
+      <trkpt lat="43.82614" lon="7.70628"><ele>687</ele></trkpt>
+      <trkpt lat="43.82606" lon="7.70625"><ele>676</ele></trkpt>
+      <trkpt lat="43.82583" lon="7.70624"><ele>684</ele></trkpt>
+      <trkpt lat="43.82560" lon="7.70620"><ele>687</ele></trkpt>
+      <trkpt lat="43.82541" lon="7.70619"><ele>688</ele></trkpt>
+      <trkpt lat="43.82510" lon="7.70590"><ele>678</ele></trkpt>
+      <trkpt lat="43.82484" lon="7.70559"><ele>673</ele></trkpt>
+      <trkpt lat="43.82478" lon="7.70549"><ele>673</ele></trkpt>
+      <trkpt lat="43.82466" lon="7.70513"><ele>662</ele></trkpt>
+      <trkpt lat="43.82460" lon="7.70465"><ele>654</ele></trkpt>
+      <trkpt lat="43.82449" lon="7.70442"><ele>650</ele></trkpt>
+      <trkpt lat="43.82441" lon="7.70436"><ele>650</ele></trkpt>
+      <trkpt lat="43.82415" lon="7.70432"><ele>651</ele></trkpt>
+      <trkpt lat="43.82406" lon="7.70428"><ele>644</ele></trkpt>
+      <trkpt lat="43.82392" lon="7.70408"><ele>642</ele></trkpt>
+      <trkpt lat="43.82378" lon="7.70400"><ele>636</ele></trkpt>
+      <trkpt lat="43.82376" lon="7.70386"><ele>636</ele></trkpt>
+      <trkpt lat="43.82359" lon="7.70397"><ele>630</ele></trkpt>
+      <trkpt lat="43.82353" lon="7.70407"><ele>634</ele></trkpt>
+      <trkpt lat="43.82352" lon="7.70413"><ele>634</ele></trkpt>
+      <trkpt lat="43.82355" lon="7.70423"><ele>634</ele></trkpt>
+      <trkpt lat="43.82364" lon="7.70436"><ele>636</ele></trkpt>
+      <trkpt lat="43.82369" lon="7.70447"><ele>636</ele></trkpt>
+      <trkpt lat="43.82372" lon="7.70474"><ele>635</ele></trkpt>
+      <trkpt lat="43.82371" lon="7.70504"><ele>632</ele></trkpt>
+      <trkpt lat="43.82380" lon="7.70542"><ele>643</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
