@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Boschetto</name>
+    <desc>Fonte: Trailforks. Blu, doppia traccia, nei due sensi (Bordighera).</desc>
+    <link href="https://www.trailforks.com/trails/boschetto-571784/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Boschetto</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.83200" lon="7.70972"/>
+      <trkpt lat="43.83191" lon="7.70971"/>
+      <trkpt lat="43.83190" lon="7.70987"/>
+      <trkpt lat="43.83186" lon="7.71000"/>
+      <trkpt lat="43.83178" lon="7.71018"/>
+      <trkpt lat="43.83168" lon="7.71033"/>
+      <trkpt lat="43.83156" lon="7.71045"/>
+      <trkpt lat="43.83124" lon="7.71068"/>
+      <trkpt lat="43.83098" lon="7.71110"/>
+      <trkpt lat="43.83075" lon="7.71118"/>
+      <trkpt lat="43.83062" lon="7.71139"/>
+      <trkpt lat="43.83033" lon="7.71167"/>
+      <trkpt lat="43.83015" lon="7.71202"/>
+      <trkpt lat="43.83008" lon="7.71212"/>
+      <trkpt lat="43.83001" lon="7.71218"/>
+      <trkpt lat="43.82993" lon="7.71220"/>
+      <trkpt lat="43.82980" lon="7.71219"/>
+      <trkpt lat="43.82965" lon="7.71210"/>
+      <trkpt lat="43.82959" lon="7.71202"/>
+      <trkpt lat="43.82959" lon="7.71192"/>
+      <trkpt lat="43.82943" lon="7.71180"/>
+      <trkpt lat="43.82927" lon="7.71158"/>
+      <trkpt lat="43.82918" lon="7.71152"/>
+      <trkpt lat="43.82911" lon="7.71151"/>
+      <trkpt lat="43.82885" lon="7.71156"/>
+      <trkpt lat="43.82870" lon="7.71157"/>
+      <trkpt lat="43.82852" lon="7.71155"/>
+      <trkpt lat="43.82823" lon="7.71146"/>
+      <trkpt lat="43.82813" lon="7.71145"/>
+      <trkpt lat="43.82780" lon="7.71153"/>
+      <trkpt lat="43.82765" lon="7.71153"/>
+      <trkpt lat="43.82755" lon="7.71146"/>
+      <trkpt lat="43.82746" lon="7.71135"/>
+      <trkpt lat="43.82738" lon="7.71122"/>
+      <trkpt lat="43.82723" lon="7.71087"/>
+      <trkpt lat="43.82715" lon="7.71080"/>
+      <trkpt lat="43.82706" lon="7.71079"/>
+      <trkpt lat="43.82682" lon="7.71093"/>
+      <trkpt lat="43.82666" lon="7.71095"/>
+      <trkpt lat="43.82619" lon="7.71084"/>
+      <trkpt lat="43.82606" lon="7.71073"/>
+      <trkpt lat="43.82597" lon="7.71054"/>
+      <trkpt lat="43.82596" lon="7.71034"/>
+    </trkseg>
+  </trk>
+</gpx>
