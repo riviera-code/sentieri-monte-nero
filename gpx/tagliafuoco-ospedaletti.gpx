@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Tagliafuoco Ospedaletti</name>
+    <desc>Fonte: Trailforks. Blu, fondo misto, nei due sensi (Sanremo Bike Resort).</desc>
+    <link href="https://www.trailforks.com/trails/tagliafuoco-ospedaletti/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Tagliafuoco Ospedaletti</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.81818" lon="7.71192"/>
+      <trkpt lat="43.81820" lon="7.71176"/>
+      <trkpt lat="43.81813" lon="7.71123"/>
+      <trkpt lat="43.81815" lon="7.71101"/>
+      <trkpt lat="43.81820" lon="7.71082"/>
+      <trkpt lat="43.81829" lon="7.71064"/>
+      <trkpt lat="43.81854" lon="7.71044"/>
+      <trkpt lat="43.81863" lon="7.71032"/>
+      <trkpt lat="43.81867" lon="7.71021"/>
+      <trkpt lat="43.81868" lon="7.71009"/>
+      <trkpt lat="43.81865" lon="7.71002"/>
+      <trkpt lat="43.81857" lon="7.70991"/>
+      <trkpt lat="43.81826" lon="7.70957"/>
+      <trkpt lat="43.81810" lon="7.70942"/>
+      <trkpt lat="43.81799" lon="7.70937"/>
+      <trkpt lat="43.81760" lon="7.70929"/>
+      <trkpt lat="43.81753" lon="7.70923"/>
+      <trkpt lat="43.81738" lon="7.70885"/>
+      <trkpt lat="43.81737" lon="7.70870"/>
+      <trkpt lat="43.81741" lon="7.70856"/>
+      <trkpt lat="43.81728" lon="7.70867"/>
+      <trkpt lat="43.81724" lon="7.70887"/>
+      <trkpt lat="43.81735" lon="7.70916"/>
+      <trkpt lat="43.81745" lon="7.70952"/>
+      <trkpt lat="43.81757" lon="7.70963"/>
+      <trkpt lat="43.81779" lon="7.70970"/>
+      <trkpt lat="43.81794" lon="7.70980"/>
+      <trkpt lat="43.81812" lon="7.70995"/>
+      <trkpt lat="43.81817" lon="7.71004"/>
+      <trkpt lat="43.81811" lon="7.71008"/>
+      <trkpt lat="43.81798" lon="7.71009"/>
+      <trkpt lat="43.81788" lon="7.71012"/>
+      <trkpt lat="43.81764" lon="7.71023"/>
+      <trkpt lat="43.81745" lon="7.71022"/>
+      <trkpt lat="43.81740" lon="7.71023"/>
+      <trkpt lat="43.81733" lon="7.71031"/>
+      <trkpt lat="43.81728" lon="7.71043"/>
+      <trkpt lat="43.81722" lon="7.71074"/>
+      <trkpt lat="43.81704" lon="7.71133"/>
+      <trkpt lat="43.81703" lon="7.71169"/>
+      <trkpt lat="43.81700" lon="7.71179"/>
+      <trkpt lat="43.81665" lon="7.71207"/>
+      <trkpt lat="43.81653" lon="7.71226"/>
+      <trkpt lat="43.81645" lon="7.71244"/>
+      <trkpt lat="43.81639" lon="7.71253"/>
+      <trkpt lat="43.81611" lon="7.71269"/>
+      <trkpt lat="43.81590" lon="7.71293"/>
+      <trkpt lat="43.81581" lon="7.71296"/>
+      <trkpt lat="43.81560" lon="7.71296"/>
+      <trkpt lat="43.81550" lon="7.71300"/>
+      <trkpt lat="43.81542" lon="7.71306"/>
+      <trkpt lat="43.81525" lon="7.71327"/>
+      <trkpt lat="43.81483" lon="7.71353"/>
+      <trkpt lat="43.81472" lon="7.71368"/>
+      <trkpt lat="43.81453" lon="7.71407"/>
+      <trkpt lat="43.81422" lon="7.71428"/>
+      <trkpt lat="43.81409" lon="7.71441"/>
+      <trkpt lat="43.81398" lon="7.71460"/>
+      <trkpt lat="43.81383" lon="7.71495"/>
+      <trkpt lat="43.81368" lon="7.71524"/>
+      <trkpt lat="43.81366" lon="7.71561"/>
+    </trkseg>
+  </trk>
+</gpx>

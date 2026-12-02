@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sentieri-monte-nero" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Tagliafuoco 2022</name>
+    <desc>Fonte: Trailforks. Verde, strada sterrata, nei due sensi (Bordighera).</desc>
+    <link href="https://www.trailforks.com/trails/tagliafuoco-2022/"><text>Trailforks</text></link>
+  </metadata>
+  <trk>
+    <name>Tagliafuoco 2022</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="43.82887" lon="7.71279"/>
+      <trkpt lat="43.82886" lon="7.71285"/>
+      <trkpt lat="43.82864" lon="7.71309"/>
+      <trkpt lat="43.82836" lon="7.71327"/>
+      <trkpt lat="43.82825" lon="7.71340"/>
+      <trkpt lat="43.82827" lon="7.71347"/>
+      <trkpt lat="43.82841" lon="7.71357"/>
+      <trkpt lat="43.82853" lon="7.71376"/>
+      <trkpt lat="43.82869" lon="7.71390"/>
+      <trkpt lat="43.82877" lon="7.71394"/>
+      <trkpt lat="43.82894" lon="7.71396"/>
+      <trkpt lat="43.82901" lon="7.71402"/>
+      <trkpt lat="43.82917" lon="7.71410"/>
+      <trkpt lat="43.82917" lon="7.71419"/>
+      <trkpt lat="43.82892" lon="7.71445"/>
+      <trkpt lat="43.82877" lon="7.71471"/>
+      <trkpt lat="43.82878" lon="7.71483"/>
+      <trkpt lat="43.82889" lon="7.71502"/>
+      <trkpt lat="43.82892" lon="7.71520"/>
+      <trkpt lat="43.82904" lon="7.71536"/>
+      <trkpt lat="43.82918" lon="7.71548"/>
+      <trkpt lat="43.82927" lon="7.71553"/>
+      <trkpt lat="43.82963" lon="7.71589"/>
+      <trkpt lat="43.82988" lon="7.71607"/>
+      <trkpt lat="43.83010" lon="7.71651"/>
+      <trkpt lat="43.83020" lon="7.71678"/>
+      <trkpt lat="43.83051" lon="7.71712"/>
+      <trkpt lat="43.83064" lon="7.71750"/>
+      <trkpt lat="43.83067" lon="7.71783"/>
+      <trkpt lat="43.83066" lon="7.71812"/>
+      <trkpt lat="43.83070" lon="7.71830"/>
+      <trkpt lat="43.83076" lon="7.71840"/>
+      <trkpt lat="43.83083" lon="7.71846"/>
+      <trkpt lat="43.83095" lon="7.71854"/>
+      <trkpt lat="43.83115" lon="7.71861"/>
+      <trkpt lat="43.83124" lon="7.71867"/>
+      <trkpt lat="43.83128" lon="7.71880"/>
+      <trkpt lat="43.83131" lon="7.71917"/>
+      <trkpt lat="43.83140" lon="7.71948"/>
+      <trkpt lat="43.83144" lon="7.71956"/>
+      <trkpt lat="43.83155" lon="7.71969"/>
+      <trkpt lat="43.83169" lon="7.71977"/>
+      <trkpt lat="43.83205" lon="7.71993"/>
+      <trkpt lat="43.83216" lon="7.71991"/>
+      <trkpt lat="43.83216" lon="7.71994"/>
+      <trkpt lat="43.83227" lon="7.72004"/>
+      <trkpt lat="43.83242" lon="7.71993"/>
+    </trkseg>
+  </trk>
+</gpx>
