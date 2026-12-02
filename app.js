@@ -23,13 +23,13 @@ const layers = {
   'Satellite': L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
     { ...tileOpts, maxZoom: 19, attribution: '© Esri' }),
 };
-const baseName = ls.get('base', 'Topografica');
+const baseName = ls.get('mappa-base', 'Satellite');
 const map = L.map('map', { zoomControl: false, layers: [layers[baseName] || layers['Topografica']] });
 map.attributionControl.setPrefix(false);
 const layersCtl = L.control.layers(layers, null, { position: 'bottomright' }).addTo(map);
 L.control.scale({ imperial: false, position: 'bottomleft' }).addTo(map);
 L.control.zoom({ position: 'bottomleft', zoomInTitle: 'Ingrandisci', zoomOutTitle: 'Rimpicciolisci' }).addTo(map);
-map.on('baselayerchange', (e) => ls.set('base', e.name));
+map.on('baselayerchange', (e) => ls.set('mappa-base', e.name));
 map.fitBounds(ZONE);
 
 // ---------- geometria ----------
